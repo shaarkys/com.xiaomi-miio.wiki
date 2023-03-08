@@ -5,11 +5,17 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 
 
 ## List of supported models
+
+### Air Monitors
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
 | WiFi | zhimi.airmonitor.v1 | Mi Air Quality Monitor | works |  |
 | WiFi | cgllc.airmonitor.b1 | Mi Air Quality Monitor gen2 | works |  |
 | WiFi | cgllc.airmonitor.s1 | Mi ClearGrass Air Detector | works |  |
+
+### Air Purifiers
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
 | WiFi | zhimi.airpurifier.v1 | Air Purifier | works |  |
 | WiFi | zhimi.airpurifier.v2 | Air Purifier v2 | works |  |
 | WiFi | zhimi.airpurifier.v3 | Air Purifier v3 | works |  |
@@ -27,6 +33,12 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | airdog.airpurifier.x7sm | Airdog X7s Air Purifier | unconfirmed |  |
 | WiFi | zhimi.airpurifier.mb3 | Air Purifier 3H | works |  |
 | WiFi | zhimi.airpurifier.mb4 | Air Purifier 3C | works | Setting favorite level doesnt work |
+
+
+### The rest
+
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
 | WiFi | zhimi.humidifier.v1 | Humidifier | works |  |
 | WiFi | zhimi.humidifier.ca1 | Humidifier 2 CA1 | works |  |
 | WiFi | zhimi.humidifier.cb1 | Humidifier 2 CB1 | works |  |
