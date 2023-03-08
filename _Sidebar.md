@@ -6,4 +6,4 @@
 * [Supported Devices](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Supported-Devices)
 
 ## Device information
-* Vacuum cleaners
+* [Vacuum cleaners](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners)
