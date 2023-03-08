@@ -2,4 +2,4 @@
 * [Home](https://github.com/jghaanstra/com.xiaomi-miio/wiki)
 * General Information
   * [Obtain token](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Obtain-token)
-  * Supported devices
+  * [Supported Devices](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Supported-Devices)
