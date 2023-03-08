@@ -1,0 +1,19 @@
+## Introduction
+The Xiamomi Mi Home eco system supports a variety of vacuum cleaner models. This page contains specific information about some flow card for vacuum cleaners paired with Homey.
+
+## Using the Go To Target action card
+This action card will send your vacuum cleaner to a specific target in the room, for instance in front of the dustbin so you can easily empty the container. The action card requires you to enter the X and Y coordinates of the location on the map where you want to send the robot. If you have not figured out the coordinates follow these instructions.
+
+* The room map is a square of 51000 by 51000 millimeters
+* The base location (typically the position of the dock when the map was created) is at [25500,25500] in the center of the map where these values are in the format [x-axis/horizontal, y-axis/vertical].
+* Increasing the first value results in going to the top of the map, increasing the second value results in going to the right of the map (as displayed inside the app). The value seems to be in millimeters (so adding 1000 to a coordinate is adding 1 meter).
+* Knowing this you can approximate the desired location and change it as follows. In our example we want to go one meter up and three meters to the right: [25500,25500] --> [26500,28500].
+* Keep testing until you have the right coordinates.
+
+![](https://github.com/jghaanstra/com.xiaomi-miio/blob/90f2ccd4f646cb9396b001cd341de6764453531b/docs/homezone.png)
+
+## Using the Clean Zone action card
+...
+
+## Using the Clean Room action card 
+...
