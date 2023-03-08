@@ -1,3 +1,5 @@
 ## Wiki Menu
 * [Home](https://github.com/jghaanstra/com.xiaomi-miio/wiki)
-* [Obtain token](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Obtain-token)
+* General Information
+  * [Obtain token](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Obtain-token)
+  * Supported devices
