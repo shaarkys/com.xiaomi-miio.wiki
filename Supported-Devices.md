@@ -34,9 +34,7 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | zhimi.airpurifier.mb3 | Air Purifier 3H | works |  |
 | WiFi | zhimi.airpurifier.mb4 | Air Purifier 3C | works | Setting favorite level doesnt work |
 
-
-### The rest
-
+### Humidifiers
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
 | WiFi | zhimi.humidifier.v1 | Humidifier | works |  |
@@ -50,6 +48,10 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | deerma.humidifier.mjjsq | Humidifier MJJSQ | works|  |
 | WiFi | leshow.humidifier.jsq1 | Humidifier JSQ001 | works|  |
 | WiFi | shuii.humidifier.jsq001 | Humidifier JSQ001 | unconfirmed |  |
+
+### Fans
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
 | WiFi | dmaker.fan.p5 | DMaker Fan 1X | works |  |
 | WiFi | zhimi.fan.v1 | ZhiMi Fan | works |  |
 | WiFi | zhimi.fan.v2 | ZhiMi Fan v2 | works |  |
@@ -59,6 +61,11 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | zhimi.fan.za3 | ZhiMi Fan | works |  |
 | WiFi | zhimi.fan.za4 | ZhiMi Fan | works |  |
 | WiFi | zhimi.fan.za5 | ZhiMi Fan | works |  |
+
+### Vacuum cleaners
+See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners) for specific details on vacuum cleaner flow cards.
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
 | WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | works |  |
 | WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | unconfirmed |  |
 | WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5e | unconfirmed |  |
@@ -72,11 +79,10 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C  | unconfirmed |  |
 | WiFi | viomi.vacuum.v7 | Viomi Vacuum | unconfirmed |  |
 | WiFi | viomi.vacuum.v8 | Viomi Vacuum | unconfirmed |  |
-| WiFi | chuangmi.plug.m1 | Mi Smart Plug WiFi | works |  |
-| WiFi | chuangmi.plug.v1 | Mi Smart Plug With USB WiFi | works |  |
-| WiFi | chuangmi.plug.v3 | Mi Smart Plug With 2 USB WiFi | works |  |
-| WiFi | qmi.powerstrip.v1 | Mi Power Strip v1 | works |  |
-| WiFi | zimi.powerstrip.v2 | Mi Power Strip v2 | works |  |
+
+### Lights
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
 | WiFi | philips.light.sread1 | Eyecare Lamp 2 | works |  |
 | WiFi | philips.light.bulb | Philips Light Bulb | works |  |
 | WiFi | philips.light.candle | Philips Candle | works |  |
@@ -85,16 +91,17 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | philips.light.zyceiling | Philips Ceiling Light | works |  |
 | WiFi | philips.light.mono1 | Philips Light Bulb Mono | works |  |
 | WiFi | philips.light.downlight | Philips Down Light | works |  |
-| WiFi | lumi.gateway.v2 | Xiaomi Gateway v1 | works |  |
-| WiFi | lumi.gateway.v3 | Xiaomi Gateway v2 | works |  |
-| WiFi | lumi.acpartner.v1 | Aqara Gateway v1 | unconfirmed | Wont work for adding ZigBee subdevices |
-| WiFi | lumi.acpartner.v2 | Aqara Gateway v2 | unconfirmed | Wont work for adding ZigBee subdevices |
-| WiFi | lumi.acpartner.v3 | Aqara Gateway v3 | unconfirmed | Wont work for adding ZigBee subdevices |
+
+### Plugs and switches
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
+| WiFi | chuangmi.plug.m1 | Mi Smart Plug WiFi | works |  |
+| WiFi | chuangmi.plug.v1 | Mi Smart Plug With USB WiFi | works |  |
+| WiFi | chuangmi.plug.v3 | Mi Smart Plug With 2 USB WiFi | works |  |
+| WiFi | qmi.powerstrip.v1 | Mi Power Strip v1 | works |  |
+| WiFi | zimi.powerstrip.v2 | Mi Power Strip v2 | works |  |
 | ZigBee subdevice | remote.b186acn01 | Aqara Wireless Wall Single Switch (Advanced) | works |  |
 | ZigBee subdevice | remote.b286acn01 | Aqara Wireless Wall Double Switch (Advanced) | works |  |
-| ZigBee subdevice | sensor_switch.aq2 | Aqara Wireless Button | works |  |
-| ZigBee subdevice | sensor_switch.aq3 | Aqara Wireless Button (Advanced) | works |  |
-| ZigBee subdevice | sensor_switch | Aqara Wireless Button | works |  |
 | ZigBee subdevice | ctrl_ln1.aq1 | Aqara Smart Wall Single Switch With Neutral | works |  |
 | ZigBee subdevice | switch_b1nacn02 | Aqara Smart Wall Single Switch With Neutral | works |  |
 | ZigBee subdevice | ctrl_ln1.aq2 | Aqara Smart Wall Double Switch With Neutral | works |  |
@@ -103,17 +110,42 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | ZigBee subdevice | switch_b1lacn02 | Aqara Smart Wall Single Switch No Neutral | works |  |
 | ZigBee subdevice | ctrl_neutral2 | Aqara Smart Wall Double Switch No Neutral | works |  |
 | ZigBee subdevice | switch_b2lacn02 | Aqara Smart Wall Double Switch No Neutral | works |  |
+
+### Gateways
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
+| WiFi | lumi.gateway.v2 | Xiaomi Gateway v1 | works |  |
+| WiFi | lumi.gateway.v3 | Xiaomi Gateway v2 | works |  |
+| WiFi | lumi.acpartner.v1 | Aqara Gateway v1 | unconfirmed | Wont work for adding ZigBee subdevices |
+| WiFi | lumi.acpartner.v2 | Aqara Gateway v2 | unconfirmed | Wont work for adding ZigBee subdevices |
+| WiFi | lumi.acpartner.v3 | Aqara Gateway v3 | unconfirmed | Wont work for adding ZigBee subdevices |
+
+### Buttons
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
+| ZigBee subdevice | sensor_switch.aq2 | Aqara Wireless Button | works |  |
+| ZigBee subdevice | sensor_switch.aq3 | Aqara Wireless Button (Advanced) | works |  |
+| ZigBee subdevice | sensor_switch | Aqara Wireless Button | works |  |
+
+### Curtains
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
 | ZigBee subdevice | curtain | Aqara Curtain Motor | works |  |
 | ZigBee subdevice | curtain.hagl04 | Aqara Curtain Motor | works |  |
 | ZigBee subdevice | curtain.aq2 | Aqara Roller Shade Controller | works |  |
+
+### Sensors
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
 | ZigBee subdevice | sensor_magnet.aq2 | Aqara Magnet Sensor | works |  |
 | ZigBee subdevice | sensor_motion.aq2 | Aqara Motion Sensor | works |  |
 | ZigBee subdevice | weather.v1 | Aqara Temperature & Humidity Sensor | works |  |
 | ZigBee subdevice | sensor_wleak.aq1 | Aqara Waterleak Sensor | works |  |
-| ZigBee subdevice | cube | Mi Aqara Cube | works |  |
-| ZigBee subdevice | sensor_cube.aqgl01 | Mi Aqara Cube | works |  |
-| ZigBee subdevice | sensor_cube | Mi Aqara Cube | works |  |
 | ZigBee subdevice | switch | Mi Wireless Button | works |  |
 | ZigBee subdevice | magnet | Mi Magnet Sensor | works |  |
 | ZigBee subdevice | motion | Mi Motion Sensor | works |  |
 | ZigBee subdevice | sensor_ht | Mi Temperature & Humidity Sensor | works |  |
+| ZigBee subdevice | cube | Mi Aqara Cube | works |  |
+| ZigBee subdevice | sensor_cube.aqgl01 | Mi Aqara Cube | works |  |
+| ZigBee subdevice | sensor_cube | Mi Aqara Cube | works |  |
+
