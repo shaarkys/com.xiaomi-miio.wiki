@@ -13,7 +13,9 @@ This action card will send your vacuum cleaner to a specific target in the room,
 ![](https://github.com/jghaanstra/com.xiaomi-miio/blob/90f2ccd4f646cb9396b001cd341de6764453531b/docs/homezone.png)
 
 ## Using the Clean Zone action card
-...
+With this action card you can command the vacuum cleaner to clean a specified zone or even multiple zones. This action card requires you to enter one or multiple zones for cleaning. A zone takes two coordinates, the first one is the bottom left corner, the other one the top right corner and at the end you can specify the number of times the zone needs to be cleaned. So a single zone would look something like this: [25200, 27500, 27250, 30250, 1]. You can specify multiple zones by separating them by a comma. So a zone cleanup with two zones would look like this: [25200, 27500, 27250, 30250, 1], [27000, 22250, 28200, 27000, 1].
+
+That's it. Enjoy zone cleaning.
 
 ## Using the Clean Room action card 
 ...
