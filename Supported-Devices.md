@@ -1,0 +1,107 @@
+The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a selection of available devices. Even devices that are identified below as supported might not fully work properly. If you want support for a specific device you can request it here on Github. Adding support can requires one of the following though.
+* Physical access to the device (by donating it)
+* Required information about the device supplied by the requester when requesting support
+* Required information about the device somewhere online in other integrations
+
+
+## List of supported models
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
+| WiFi | zhimi.airmonitor.v1 | Mi Air Quality Monitor | works |  |
+| WiFi | cgllc.airmonitor.b1 | Mi Air Quality Monitor gen2 | works |  |
+| WiFi | cgllc.airmonitor.s1 | Mi ClearGrass Air Detector | works |  |
+| WiFi | zhimi.airpurifier.v1 | Air Purifier | works |  |
+| WiFi | zhimi.airpurifier.v2 | Air Purifier v2 | works |  |
+| WiFi | zhimi.airpurifier.v3 | Air Purifier v3 | works |  |
+| WiFi | zhimi.airpurifier.v4 | Air Purifier v4 | works |  |
+| WiFi | zhimi.airpurifier.v5 | Air Purifier v5 | works |  |
+| WiFi | zhimi.airpurifier.v6 | Air Purifier Pro | works |  |
+| WiFi | zhimi.airpurifier.v7 | Air Purifier Pro v7 | works |  |
+| WiFi | zhimi.airpurifier.m1 | Air Purifier 2 Mini | works |  |
+| WiFi | zhimi.airpurifier.m2 | Air Purifier Mini | works |  |
+| WiFi | zhimi.airpurifier.ma2 | Air Purifier MA2 | works |  |
+| WiFi | zhimi.airpurifier.mc1 | Air Purifier 2S | works |  |
+| WiFi | zhimi.airpurifier.mc2 | Air Purifier 2H | works |  |
+| WiFi | airdog.airpurifier.x3 | Airdog X3 Air Purifier | unconfirmed |  |
+| WiFi | airdog.airpurifier.x5 | Airdog X5 Air Purifier | unconfirmed |  |
+| WiFi | airdog.airpurifier.x7sm | Airdog X7s Air Purifier | unconfirmed |  |
+| WiFi | zhimi.airpurifier.mb3 | Air Purifier 3H | works |  |
+| WiFi | zhimi.airpurifier.mb4 | Air Purifier 3C | works | Setting favorite level doesnt work |
+| WiFi | zhimi.humidifier.v1 | Humidifier | works |  |
+| WiFi | zhimi.humidifier.ca1 | Humidifier 2 CA1 | works |  |
+| WiFi | zhimi.humidifier.cb1 | Humidifier 2 CB1 | works |  |
+| WiFi | zhimi.humidifier.ca4 | Humidifier 2 CA4 | unconfirmed |  |
+| WiFi | deerma.humidifier.jsq | Humidifier JSQ | works|  |
+| WiFi | deerma.humidifier.jsq1 | Humidifier JSQ1 | unconfirmed |  |
+| WiFi | deerma.humidifier.jsq4 | Humidifier JSQ4 | works|  |
+| WiFi | deerma.humidifier.jsq5 | Humidifier JSQ5 | works|  |
+| WiFi | deerma.humidifier.mjjsq | Humidifier MJJSQ | works|  |
+| WiFi | leshow.humidifier.jsq1 | Humidifier JSQ001 | works|  |
+| WiFi | shuii.humidifier.jsq001 | Humidifier JSQ001 | unconfirmed |  |
+| WiFi | dmaker.fan.p5 | DMaker Fan 1X | works |  |
+| WiFi | zhimi.fan.v1 | ZhiMi Fan | works |  |
+| WiFi | zhimi.fan.v2 | ZhiMi Fan v2 | works |  |
+| WiFi | zhimi.fan.v3 | ZhiMi Fan v3 | works |  |
+| WiFi | zhimi.fan.sa1 | ZhiMi Fan | works |  |
+| WiFi | zhimi.fan.za1 | ZhiMi Fan | works |  |
+| WiFi | zhimi.fan.za3 | ZhiMi Fan | works |  |
+| WiFi | zhimi.fan.za4 | ZhiMi Fan | works |  |
+| WiFi | zhimi.fan.za5 | ZhiMi Fan | works |  |
+| WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | works |  |
+| WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | unconfirmed |  |
+| WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5e | unconfirmed |  |
+| WiFi | roborock.vacuum.c1 | RoboRock Vacuum S5 Max | unconfirmed |  |
+| WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | unconfirmed |  |
+| WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed |  |
+| WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed |  |
+| WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed |  |
+| WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV  | unconfirmed |  |
+| WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed |  |
+| WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C  | unconfirmed |  |
+| WiFi | viomi.vacuum.v7 | Viomi Vacuum | unconfirmed |  |
+| WiFi | viomi.vacuum.v8 | Viomi Vacuum | unconfirmed |  |
+| WiFi | chuangmi.plug.m1 | Mi Smart Plug WiFi | works |  |
+| WiFi | chuangmi.plug.v1 | Mi Smart Plug With USB WiFi | works |  |
+| WiFi | chuangmi.plug.v3 | Mi Smart Plug With 2 USB WiFi | works |  |
+| WiFi | qmi.powerstrip.v1 | Mi Power Strip v1 | works |  |
+| WiFi | zimi.powerstrip.v2 | Mi Power Strip v2 | works |  |
+| WiFi | philips.light.sread1 | Eyecare Lamp 2 | works |  |
+| WiFi | philips.light.bulb | Philips Light Bulb | works |  |
+| WiFi | philips.light.candle | Philips Candle | works |  |
+| WiFi | philips.light.candle2 | Philips Candle v2 | works |  |
+| WiFi | philips.light.ceiling | Philips Ceiling Light | works |  |
+| WiFi | philips.light.zyceiling | Philips Ceiling Light | works |  |
+| WiFi | philips.light.mono1 | Philips Light Bulb Mono | works |  |
+| WiFi | philips.light.downlight | Philips Down Light | works |  |
+| WiFi | lumi.gateway.v2 | Xiaomi Gateway v1 | works |  |
+| WiFi | lumi.gateway.v3 | Xiaomi Gateway v2 | works |  |
+| WiFi | lumi.acpartner.v1 | Aqara Gateway v1 | unconfirmed | Wont work for adding ZigBee subdevices |
+| WiFi | lumi.acpartner.v2 | Aqara Gateway v2 | unconfirmed | Wont work for adding ZigBee subdevices |
+| WiFi | lumi.acpartner.v3 | Aqara Gateway v3 | unconfirmed | Wont work for adding ZigBee subdevices |
+| ZigBee subdevice | remote.b186acn01 | Aqara Wireless Wall Single Switch (Advanced) | works |  |
+| ZigBee subdevice | remote.b286acn01 | Aqara Wireless Wall Double Switch (Advanced) | works |  |
+| ZigBee subdevice | sensor_switch.aq2 | Aqara Wireless Button | works |  |
+| ZigBee subdevice | sensor_switch.aq3 | Aqara Wireless Button (Advanced) | works |  |
+| ZigBee subdevice | sensor_switch | Aqara Wireless Button | works |  |
+| ZigBee subdevice | ctrl_ln1.aq1 | Aqara Smart Wall Single Switch With Neutral | works |  |
+| ZigBee subdevice | switch_b1nacn02 | Aqara Smart Wall Single Switch With Neutral | works |  |
+| ZigBee subdevice | ctrl_ln1.aq2 | Aqara Smart Wall Double Switch With Neutral | works |  |
+| ZigBee subdevice | switch_b2nacn02 | Aqara Smart Wall Double Switch With Neutral | works |  |
+| ZigBee subdevice | ctrl_neutral1 | Aqara Smart Wall Single Switch No Neutral | works |  |
+| ZigBee subdevice | switch_b1lacn02 | Aqara Smart Wall Single Switch No Neutral | works |  |
+| ZigBee subdevice | ctrl_neutral2 | Aqara Smart Wall Double Switch No Neutral | works |  |
+| ZigBee subdevice | switch_b2lacn02 | Aqara Smart Wall Double Switch No Neutral | works |  |
+| ZigBee subdevice | curtain | Aqara Curtain Motor | works |  |
+| ZigBee subdevice | curtain.hagl04 | Aqara Curtain Motor | works |  |
+| ZigBee subdevice | curtain.aq2 | Aqara Roller Shade Controller | works |  |
+| ZigBee subdevice | sensor_magnet.aq2 | Aqara Magnet Sensor | works |  |
+| ZigBee subdevice | sensor_motion.aq2 | Aqara Motion Sensor | works |  |
+| ZigBee subdevice | weather.v1 | Aqara Temperature & Humidity Sensor | works |  |
+| ZigBee subdevice | sensor_wleak.aq1 | Aqara Waterleak Sensor | works |  |
+| ZigBee subdevice | cube | Mi Aqara Cube | works |  |
+| ZigBee subdevice | sensor_cube.aqgl01 | Mi Aqara Cube | works |  |
+| ZigBee subdevice | sensor_cube | Mi Aqara Cube | works |  |
+| ZigBee subdevice | switch | Mi Wireless Button | works |  |
+| ZigBee subdevice | magnet | Mi Magnet Sensor | works |  |
+| ZigBee subdevice | motion | Mi Motion Sensor | works |  |
+| ZigBee subdevice | sensor_ht | Mi Temperature & Humidity Sensor | works |  |
