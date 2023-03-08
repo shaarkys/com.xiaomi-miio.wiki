@@ -17,3 +17,16 @@ With this action card you can command the vacuum cleaner to clean a specified zo
 
 ## Using the Clean Room action card 
 With this action card you can command the vacuum cleaner to clean specific rooms. This action card requires you to enter a comma separated list of the ID's of the rooms you want cleaned. Unfortunately there is no way to enter the room name so it requires some trail and error to figure out which ID corresponds to which room. The current list of saved room ID's can be found under the device settings. This setting is updated every time changes are made to the room layout through the Xiaomi Home smartphone app. And if changed, you will need to edit your flow cards to match the correct room ID's again.
+
+## Using the Status Changed trigger card
+The vacuum status changed trigger card will enable you to make advanced flows based on what the vacuum cleaner is doing. In the list below you will find a list of all the available statuses that can be used with the token of the trigger card. that the status card understands:
+* **charger-offline**: Find out if the vacuum cleaner is unable to find the docking station.
+* **cleaning**: The vacuum cleaner is busy cleaning.
+* **returning**: The vacuum cleaner is busy returning to the dock.
+* **charging**: The vacuum cleaner is charging. When the battery is fully charged, this status will change to docked.
+* **charging-error**: The vacuum cleaner is not able to charge.
+* **paused**: The vacuum cleaner is paused during work.
+* **spot-cleaning**: The vacuum cleaner is busy doing a spot cleaning.
+* **error**: The vacuum cleaner has an error, maybe something is jamming the brush.
+* **docked**: The vacuums battery is fully charged and it’s at his dock.
+* **zone-cleaning**: The vacuum is busy doing a zone cleanup
