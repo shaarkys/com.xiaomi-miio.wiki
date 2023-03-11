@@ -70,9 +70,9 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | unconfirmed | |
 | WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | |
 | WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | |
-| WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | unconfirmed | |
-| WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5e | unconfirmed | |
-| WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | unconfirmed | |
+| WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | works | |
+| WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5e | works | |
+| WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | works | |
 | WiFi | roborock.vacuum.t4 | RoboRock Vacuum T4 | unconfirmed | |
 | WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | |
 | WiFi | roborock.vacuum.a08 | RoboRock Vacuum S6 Pure | unconfirmed | |
@@ -80,7 +80,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV | unconfirmed | |
 | WiFi | roborock.vacuum.a11 | RoboRock Vacuum T7 | unconfirmed | |
 | WiFi | roborock.vacuum.a14 | RoboRock Vacuum T7S | unconfirmed |  |
-| WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | unconfirmed | |
+| WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | works | |
 | WiFi | roborock.vacuum.a19 | RoboRock Vacuum S4 Max | unconfirmed | |
 | WiFi | roborock.vacuum.a26 | RoboRock Vacuum G10S Pro | unconfirmed | |
 | WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | unconfirmed | |
