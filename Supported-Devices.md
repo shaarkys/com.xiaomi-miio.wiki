@@ -71,6 +71,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.c1 | RoboRock Vacuum S5 Max | unconfirmed | Use the device specific driver |
 | WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | unconfirmed | Try the V1, 1S, S5 device specific driver |
 | WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV  | unconfirmed | Try the V1, 1S, S5 device specific driver |
+| WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7  | unconfirmed | Try the V1, 1S, S5 device specific driver |
 | WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | Use the device specific driver |
 | WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | Try different drivers to see which works best |
 | WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | Try different drivers to see which works best |
