@@ -67,10 +67,14 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 |---|---|---|---|---|
 | WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | works | Use the device specific driver |
 | WiFi | roborock.vacuum.c1 | RoboRock Vacuum S5 Max | unconfirmed | Use the device specific driver |
-| WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | Use the device specific driver |
+| WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | unconfirmed | Use the device specific driver |
+| WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | Try different drivers to see which works best |
+| WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | Try different drivers to see which works best |
 | WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | unconfirmed | Use the device specific driver |
 | WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5e | unconfirmed | Use the device specific driver |
 | WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | unconfirmed | Try the V1, 1S, S5 device specific driver |
+| WiFi | roborock.vacuum.t4 | RoboRock Vacuum T4 | unconfirmed | Try different drivers to see which works best |
+| WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | Use the device specific driver |
 | WiFi | roborock.vacuum.a08 | RoboRock Vacuum S6 Pure | unconfirmed | Use the device specific driver |
 | WiFi | roborock.vacuum.a09 | RoboRock Vacuum T7 Pro | unconfirmed | Try the V1, 1S, S5 device specific driver |
 | WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV | unconfirmed | Try the V1, 1S, S5 device specific driver |
@@ -78,9 +82,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a14 | RoboRock Vacuum T7S | unconfirmed | Try the V1, 1S, S5 device specific driver |
 | WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | unconfirmed | Try the V1, 1S, S5 device specific driver |
 | WiFi | roborock.vacuum.a19 | RoboRock Vacuum S4 Max | unconfirmed | Try the V1, 1S, S5 device specific driver |
-| WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | Use the device specific driver |
-| WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | Try different drivers to see which works best |
-| WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | Try different drivers to see which works best |
+| WiFi | roborock.vacuum.a26 | RoboRock Vacuum G10S Pro | unconfirmed | Try the V1, 1S, S5 device specific driver |
+| WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | unconfirmed | Try the V1, 1S, S5 device specific driver |
 | WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | unconfirmed | Try different drivers to see which works best |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed | Try different drivers to see which works best |
 | WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C  | unconfirmed | Try different drivers to see which works best |
