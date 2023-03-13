@@ -52,6 +52,7 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
 | WiFi | dmaker.fan.p5 | DMaker Fan 1X | works | Use generic Dmaker fan driver |
+| WiFi | dmaker.fan.p15 | Mi Smart Standing Fan Pro | untested | Use generic Dmaker fan driver |
 | WiFi | zhimi.fan.v1 | Pedestal Fan v1 | works | Use generic Zhimi fan driver |
 | WiFi | zhimi.fan.v2 | Smartmi DC Pedestal Fan v2 | works | Use generic Zhimi fan driver |
 | WiFi | zhimi.fan.v3 | Smartmi DC Pedestal Fan v3 | works | Use generic Zhimi fan driver |
@@ -86,7 +87,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | unconfirmed | |
 | WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | unconfirmed | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed | |
-| WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C  | unconfirmed | |
+| WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C | unconfirmed | |
+| WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop | Unsupported | https://github.com/jghaanstra/com.xiaomi-miio/issues/176 |
 | WiFi | viomi.vacuum.v7 | Viomi Vacuum | unconfirmed | |
 | WiFi | viomi.vacuum.v8 | Viomi Vacuum | unconfirmed | |
 
