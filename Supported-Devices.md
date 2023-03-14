@@ -37,8 +37,8 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
 | WiFi | zhimi.humidifier.v1 | Humidifier | works |  |
-| WiFi | zhimi.humidifier.ca1 | Humidifier 2 CA1 | works |  |
-| WiFi | zhimi.humidifier.cb1 | Humidifier 2 CB1 | works |  |
+| WiFi | zhimi.humidifier.ca1 | Humidifier 2 CA1 | works | The generic humidifier v2 driver seems to work best |
+| WiFi | zhimi.humidifier.cb1 | Humidifier 2 CB1 | works | The generic humidifier v2 driver seems to work best |
 | WiFi | zhimi.humidifier.ca4 | Humidifier 2 CA4 | unconfirmed |  |
 | WiFi | deerma.humidifier.jsq | Humidifier JSQ | works|  |
 | WiFi | deerma.humidifier.jsq1 | Humidifier JSQ1 | unconfirmed |  |
