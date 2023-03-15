@@ -25,7 +25,7 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | zhimi.airpurifier.m1 | Air Purifier 2 Mini | works |  |
 | WiFi | zhimi.airpurifier.m2 | Air Purifier Mini | works |  |
 | WiFi | zhimi.airpurifier.ma2 | Air Purifier MA2 | works |  |
-| WiFi | zhimi.airpurifier.mc1 | Air Purifier 2S | works |  |
+| WiFi | zhimi.airpurifier.mc1 | Air Purifier 2S | works | use Mi Humidifier v1 / 2S driver |
 | WiFi | zhimi.airpurifier.mc2 | Air Purifier 2H | works |  |
 | WiFi | airdog.airpurifier.x3 | Airdog X3 Air Purifier | unconfirmed |  |
 | WiFi | airdog.airpurifier.x5 | Airdog X5 Air Purifier | unconfirmed |  |
