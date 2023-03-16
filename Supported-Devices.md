@@ -84,6 +84,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | works | |
 | WiFi | roborock.vacuum.a19 | RoboRock Vacuum S4 Max | unconfirmed | |
 | WiFi | roborock.vacuum.a26 | RoboRock Vacuum G10S Pro | unconfirmed | |
+| WiFi | roborock.vacuum.a27 | RoboRock Vacuum S7 MaxV Ultra | unconfirmed | |
 | WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | unconfirmed | |
 | WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | unconfirmed | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed | |
