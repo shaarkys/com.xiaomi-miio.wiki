@@ -52,7 +52,9 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
 | WiFi | dmaker.fan.p5 | DMaker Fan 1X | works | Use generic Dmaker fan driver |
-| WiFi | dmaker.fan.p15 | Mi Smart Standing Fan Pro | untested | Use generic Dmaker fan driver |
+| WiFi | dmaker.fan.1c | Mi Smart Standing Fan 2 Lite | works | Use Mi Smart Standing Fan 2 Lite driver |
+| WiFi | dmaker.fan.p11 | Mi Smart Standing Fan Pro | works| use Mi Smart Standing Fan Pro driver |
+| WiFi | dmaker.fan.p15 | Mi Smart Standing Fan Pro EU | works| Use generic Dmaker fan driver |
 | WiFi | zhimi.fan.v1 | Pedestal Fan v1 | works | Use generic Zhimi fan driver |
 | WiFi | zhimi.fan.v2 | Smartmi DC Pedestal Fan v2 | works | Use generic Zhimi fan driver |
 | WiFi | zhimi.fan.v3 | Smartmi DC Pedestal Fan v3 | works | Use generic Zhimi fan driver |
