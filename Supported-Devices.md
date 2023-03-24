@@ -80,7 +80,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | |
 | WiFi | roborock.vacuum.a08 | RoboRock Vacuum S6 Pure | unconfirmed | |
 | WiFi | roborock.vacuum.a09 | RoboRock Vacuum T7 Pro | unconfirmed | |
-| WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV | unconfirmed | |
+| WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV | works| |
 | WiFi | roborock.vacuum.a11 | RoboRock Vacuum T7 | unconfirmed | |
 | WiFi | roborock.vacuum.a14 | RoboRock Vacuum T7S | unconfirmed |  |
 | WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | works | |
