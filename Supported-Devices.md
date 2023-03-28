@@ -69,7 +69,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
 | WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | works | |
-| WiFi | roborock.vacuum.c1 | RoboRock Vacuum S5 Max | unconfirmed | |
+| WiFi | roborock.vacuum.c1 | RoboRock Vacuum S5 Max | (partially) works | |
 | WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | unconfirmed | |
 | WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | |
 | WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | |
