@@ -133,6 +133,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | ZigBee subdevice | switch_b1lacn02 | Aqara Smart Wall Single Switch No Neutral | works |  |
 | ZigBee subdevice | ctrl_neutral2 | Aqara Smart Wall Double Switch No Neutral | works |  |
 | ZigBee subdevice | switch_b2lacn02 | Aqara Smart Wall Double Switch No Neutral | works |  |
+| ZigBee subdevice | relay_c2acn01 | Aqara 2 Channel Relay | works |  |
 
 ### Gateways
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
