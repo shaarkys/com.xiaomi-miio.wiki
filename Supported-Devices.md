@@ -91,7 +91,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | unconfirmed | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed | |
 | WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop | works| use Dreame Bot L10 Pro / Xiaomi Vacuum 1T driver |
-| WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C | unconfirmed | |
+| WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C | unconfirmed | Xiaomi Mijia Vacuum 1C |
 | WiFi | dreame.vacuum.p2008 | Dreame Robot Vacuum-Mop F9 | unconfirmed | Dreame Advanced Vacuum Cleaner |
 | WiFi | dreame.vacuum.p2009 | Dreame Robot Vacuum D9 | unconfirmed | Dreame Advanced Vacuum Cleaner |
 | WiFi | dreame.vacuum.p2028 | Dreame Bot Z10 Pro | unconfirmed | Dreame Advanced Vacuum Cleaner |
