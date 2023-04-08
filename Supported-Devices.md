@@ -55,13 +55,12 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | dmaker.fan.1c | Mi Smart Standing Fan 2 Lite | works | Use Mi Smart Standing Fan 2 Lite driver |
 | WiFi | dmaker.fan.p11 | Mi Smart Standing Fan Pro | works| use Mi Smart Standing Fan Pro driver |
 | WiFi | dmaker.fan.p15 | Mi Smart Standing Fan Pro EU | works| Use generic Dmaker fan driver |
-| WiFi | zhimi.fan.v1 | Pedestal Fan v1 | works | Use generic Zhimi fan driver |
-| WiFi | zhimi.fan.v2 | Smartmi DC Pedestal Fan v2 | works | Use generic Zhimi fan driver |
-| WiFi | zhimi.fan.v3 | Smartmi DC Pedestal Fan v3 | works | Use generic Zhimi fan driver |
-| WiFi | zhimi.fan.sa1 | Mi Standing Fan | works | Use generic Zhimi fan driver |
-| WiFi | zhimi.fan.za1 | Smartmi Inverter Pedestal Fan | works | Use generic Zhimi fan driver |
-| WiFi | zhimi.fan.za3 | Smartmi Standing Fan 2 | works | Use generic Zhimi fan driver |
-| WiFi | zhimi.fan.za4 | Smartmi Standing Fan 2S | works | Use device specific driver |
+| WiFi | zhimi.fan.v2 | Smartmi DC Pedestal Fan v2 | works | Use advanced Zhimi Fan driver |
+| WiFi | zhimi.fan.v3 | Smartmi DC Pedestal Fan v3 | works | Use advanced Zhimi Fan driver |
+| WiFi | zhimi.fan.sa1 | Mi Standing Fan | works | Use advanced Zhimi Fan driver |
+| WiFi | zhimi.fan.za1 | Smartmi Inverter Pedestal Fan | works | Use advanced Zhimi Fan driver |
+| WiFi | zhimi.fan.za3 | Smartmi Standing Fan 2 | works | Use advanced Zhimi Fan driver |
+| WiFi | zhimi.fan.za4 | Smartmi Standing Fan 2S | works | Use advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.za5 | Smartmi Standing Fan 3 | works | Use device specific driver |
 
 ### Vacuum cleaners
