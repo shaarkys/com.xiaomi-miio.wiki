@@ -51,7 +51,7 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 ### Fans
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
-| WiFi | dmaker.fan.p5 | DMaker Fan 1X | works | Use generic Dmaker fan driver |
+| WiFi | dmaker.fan.p5 | DMaker Fan 1X | works | Use Basic Dmaker Fan driver |
 | WiFi | dmaker.fan.1c | Mi Smart Standing Fan 2 Lite | works | Use Advanced Mi Smart Standing Fan driver |
 | WiFi | dmaker.fan.p9 | Mi Smart Tower Fan | works| Use Advanced Mi Smart Standing Fan driver |
 | WiFi | dmaker.fan.p10 | Mi Smart Standing Fan 2 | works| Use Advanced Mi Smart Standing Fan driver |
