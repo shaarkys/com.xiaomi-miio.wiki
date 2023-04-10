@@ -71,42 +71,42 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners) for specific details on vacuum cleaner flow cards.
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
-| WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | works | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.c1 | RoboRock Vacuum C1 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.t4 | RoboRock Vacuum T4 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | works | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5 Max | works | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | works | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a08 | RoboRock Vacuum S6 Pure | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a09 | RoboRock Vacuum T7 Pro | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV | works | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a11 | RoboRock Vacuum T7 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a14 | RoboRock Vacuum T7S | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | works | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a19 | RoboRock Vacuum S4 Max | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a23 | RoboRock Vacuum Vacuum T7S Plus | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a26 | RoboRock Vacuum G10S Pro | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a27 | RoboRock Vacuum S7 MaxV Ultra | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a29 | RoboRock Vacuum G10 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a34 | RoboRock Vacuum Q5 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a40 | RoboRock Vacuum Q7 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a46 | RoboRock Vacuum G10S | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.a62 | RoboRock Vacuum S7 Pro Ultra | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | works | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.c1 | RoboRock Vacuum C1 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.t4 | RoboRock Vacuum T4 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | works | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5 Max | works | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | works | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a08 | RoboRock Vacuum S6 Pure | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a09 | RoboRock Vacuum T7 Pro | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV | works | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a11 | RoboRock Vacuum T7 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a14 | RoboRock Vacuum T7S | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | works | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a19 | RoboRock Vacuum S4 Max | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a23 | RoboRock Vacuum Vacuum T7S Plus | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a26 | RoboRock Vacuum G10S Pro | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a27 | RoboRock Vacuum S7 MaxV Ultra | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a29 | RoboRock Vacuum G10 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a34 | RoboRock Vacuum Q5 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a40 | RoboRock Vacuum Q7 | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a46 | RoboRock Vacuum G10S | unconfirmed | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a62 | RoboRock Vacuum S7 Pro Ultra | unconfirmed | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | unconfirmed | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed | |
 | WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop | works| use Dreame Bot L10 Pro / Xiaomi Vacuum 1T driver |
 | WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C | unconfirmed | Use Xiaomi Mijia Vacuum 1C driver |
-| WiFi | dreame.vacuum.p2008 | Dreame Robot Vacuum-Mop F9 | unconfirmed | Use Dreame Advanced Vacuum Cleaner driver |
-| WiFi | dreame.vacuum.p2009 | Dreame Robot Vacuum D9 | unconfirmed | Use Dreame Advanced Vacuum Cleaner driver |
-| WiFi | dreame.vacuum.p2028 | Dreame Bot Z10 Pro | unconfirmed | Use Dreame Advanced Vacuum Cleaner driver |
-| WiFi | dreame.vacuum.p2041o | Mi Robot Vacuum-Mop 2 Pro+ | unconfirmed | Use Dreame Advanced Vacuum Cleaner driver |
-| WiFi | dreame.vacuum.p2150a | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Dreame Advanced Vacuum Cleaner driver |
-| WiFi | dreame.vacuum.p2150o | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Dreame Advanced Vacuum Cleaner driver |
+| WiFi | dreame.vacuum.p2008 | Dreame Robot Vacuum-Mop F9 | unconfirmed | Use Advanced Dreame driver |
+| WiFi | dreame.vacuum.p2009 | Dreame Robot Vacuum D9 | unconfirmed | Use Advanced Dreame driver |
+| WiFi | dreame.vacuum.p2028 | Dreame Bot Z10 Pro | unconfirmed | Use Advanced Dreame driver |
+| WiFi | dreame.vacuum.p2041o | Mi Robot Vacuum-Mop 2 Pro+ | unconfirmed | Use Advanced Dreame driver |
+| WiFi | dreame.vacuum.p2150a | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame driver |
+| WiFi | dreame.vacuum.p2150o | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame driver |
 | WiFi | dreame.vacuum.p2029 | Dreame Bot L10 Pro | unconfirmed | Dreame Bot L10 Pro / Use Xiaomi Vacuum 1T driver |
 | WiFi | dreame.vacuum.p2041 | Xiaomi Vacuum 1T | unconfirmed | Dreame Bot L10 Pro / Use Xiaomi Vacuum 1T driver |
 | WiFi | viomi.vacuum.v7 | Viomi Vacuum | unconfirmed | |
@@ -115,22 +115,22 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 ### Lights
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
-| WiFi | philips.light.sread1 | Eyecare Lamp 2 | works |  |
-| WiFi | philips.light.bulb | Philips Light Bulb | works |  |
-| WiFi | philips.light.candle | Philips Candle | works |  |
-| WiFi | philips.light.candle2 | Philips Candle v2 | works |  |
-| WiFi | philips.light.ceiling | Philips Ceiling Light | works |  |
-| WiFi | philips.light.zyceiling | Philips Ceiling Light | works |  |
-| WiFi | philips.light.mono1 | Philips Light Bulb Mono | works |  |
-| WiFi | philips.light.downlight | Philips Down Light | works |  |
+| WiFi | philips.light.sread1 | Eyecare Lamp 2 | works | Use Philips Eyecare Lamp driver |
+| WiFi | philips.light.bulb | Philips Light Bulb | works | Use Philips Lights Generic driver |
+| WiFi | philips.light.candle | Philips Candle | works | Use Philips Lights Generic driver |
+| WiFi | philips.light.candle2 | Philips Candle v2 | works | Use Philips Lights Generic driver |
+| WiFi | philips.light.ceiling | Philips Ceiling Light | works | Use Philips Lights Generic driver |
+| WiFi | philips.light.zyceiling | Philips Ceiling Light | works | Use Philips Lights Generic driver |
+| WiFi | philips.light.mono1 | Philips Light Bulb Mono | works | Use Philips Lights Generic driver |
+| WiFi | philips.light.downlight | Philips Down Light | works | Use Philips Lights Generic driver |
 
 ### Plugs and switches
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
-| WiFi | chuangmi.plug.m1 | Mi Smart Plug WiFi | works |  |
-| WiFi | chuangmi.plug.v1 | Mi Smart Plug With USB WiFi | works |  |
-| WiFi | chuangmi.plug.v3 | Mi Smart Plug With 2 USB WiFi | works |  |
-| WiFi | qmi.powerstrip.v1 | Mi Power Strip v1 | works |  |
+| WiFi | chuangmi.plug.m1 | Mi Smart Plug WiFi | works | Use Mi Smart Plug driver |
+| WiFi | chuangmi.plug.v1 | Mi Smart Plug With USB WiFi | works | Use Mi Smart Plug With 1 or 2 USB driver |
+| WiFi | chuangmi.plug.v3 | Mi Smart Plug With 2 USB WiFi | works | Use Mi Smart Plug With 1 or 2 USB driver |
+| WiFi | qmi.powerstrip.v1 | Mi Power Strip v1 | works | Use Chingmi Smart Power Strip driver |
 | WiFi | zimi.powerstrip.v2 | Mi Power Strip v2 | works |  |
 | ZigBee subdevice | remote.b186acn01 | Aqara Wireless Wall Single Switch (Advanced) | works |  |
 | ZigBee subdevice | remote.b286acn01 | Aqara Wireless Wall Double Switch (Advanced) | works |  |
@@ -181,4 +181,3 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | ZigBee subdevice | cube | Mi Aqara Cube | works |  |
 | ZigBee subdevice | sensor_cube.aqgl01 | Mi Aqara Cube | works |  |
 | ZigBee subdevice | sensor_cube | Mi Aqara Cube | works |  |
-
