@@ -76,10 +76,10 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | roborock.vacuum.t4 | RoboRock Vacuum T4 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | works | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5 Max | works | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | works | Use Advanced Roborock Vacuumcleaner driver |
-| WiFi | roborock.vacuum.t4 | RoboRock Vacuum T4 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.a08 | RoboRock Vacuum S6 Pure | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.a09 | RoboRock Vacuum T7 Pro | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
@@ -88,9 +88,15 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a14 | RoboRock Vacuum T7S | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | works | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.a19 | RoboRock Vacuum S4 Max | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | roborock.vacuum.a23 | RoboRock Vacuum Vacuum T7S Plus | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.a26 | RoboRock Vacuum G10S Pro | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.a27 | RoboRock Vacuum S7 MaxV Ultra | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | roborock.vacuum.a29 | RoboRock Vacuum G10 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | roborock.vacuum.a34 | RoboRock Vacuum Q5 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | roborock.vacuum.a40 | RoboRock Vacuum Q7 | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | roborock.vacuum.a46 | RoboRock Vacuum G10S | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
+| WiFi | roborock.vacuum.a62 | RoboRock Vacuum S7 Pro Ultra | unconfirmed | Use Advanced Roborock Vacuumcleaner driver |
 | WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | unconfirmed | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed | |
 | WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop | works| use Dreame Bot L10 Pro / Xiaomi Vacuum 1T driver |
