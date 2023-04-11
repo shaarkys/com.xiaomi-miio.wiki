@@ -107,8 +107,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | dreame.vacuum.p2041o | Mi Robot Vacuum-Mop 2 Pro+ | unconfirmed | Use Advanced Dreame driver |
 | WiFi | dreame.vacuum.p2150a | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame driver |
 | WiFi | dreame.vacuum.p2150o | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2029 | Dreame Bot L10 Pro | unconfirmed | Dreame Bot L10 Pro / Use Xiaomi Vacuum 1T driver |
-| WiFi | dreame.vacuum.p2041 | Xiaomi Vacuum 1T | unconfirmed | Dreame Bot L10 Pro / Use Xiaomi Vacuum 1T driver |
+| WiFi | dreame.vacuum.p2029 | Dreame Bot L10 Pro | unconfirmed | Use Advanced Dreame driver |
+| WiFi | dreame.vacuum.p2041 | Xiaomi Vacuum 1T | unconfirmed | Use Advanced Dreame driver |
 | WiFi | viomi.vacuum.v7 | Viomi Vacuum | unconfirmed | |
 | WiFi | viomi.vacuum.v8 | Viomi Vacuum | unconfirmed | |
 
