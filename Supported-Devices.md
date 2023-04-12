@@ -18,7 +18,6 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | zhimi.airpurifier.v1 | Air Purifier | works | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.v2 | Air Purifier v2 | works | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.v3 | Air Purifier v3 | works | Use Advanced Older Mi Air Purifier driver |
-| WiFi | zhimi.airpurifier.v4 | Air Purifier v4 | works | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.v5 | Air Purifier v5 | works | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.v6 | Air Purifier Pro | works | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.v7 | Air Purifier Pro v7 | works | Use Advanced Older Mi Air Purifier driver |
