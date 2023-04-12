@@ -15,21 +15,21 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 ### Air Purifiers
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
-| WiFi | zhimi.airpurifier.v1 | Air Purifier | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.v2 | Air Purifier v2 | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.v3 | Air Purifier v3 | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.v4 | Air Purifier v4 | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.v5 | Air Purifier v5 | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.v6 | Air Purifier Pro | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.v7 | Air Purifier Pro v7 | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.m1 | Air Purifier 2 Mini | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.m2 | Air Purifier Mini | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.ma1 | Air Purifier 2S | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.ma2 | Air Purifier 2S | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.sa1 | Air Purifier Super/Max | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.sa2 | Air Purifier Super/Max 2 | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.mc1 | Air Purifier 2S | works | Use Advanced Older Air Purifier driver |
-| WiFi | zhimi.airpurifier.mc2 | Air Purifier 2H | works | Use Advanced Older Air Purifier driver |
+| WiFi | zhimi.airpurifier.v1 | Air Purifier | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.v2 | Air Purifier v2 | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.v3 | Air Purifier v3 | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.v4 | Air Purifier v4 | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.v5 | Air Purifier v5 | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.v6 | Air Purifier Pro | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.v7 | Air Purifier Pro v7 | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.m1 | Air Purifier 2 Mini | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.m2 | Air Purifier Mini | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.ma1 | Air Purifier 2S | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.ma2 | Air Purifier 2S | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.sa1 | Air Purifier Super/Max | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.sa2 | Air Purifier Super/Max 2 | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.mc1 | Air Purifier 2S | works | Use Advanced Older Mi Air Purifier driver |
+| WiFi | zhimi.airpurifier.mc2 | Air Purifier 2H | works | Use Advanced Older Mi Air Purifier driver |
 | WiFi | airdog.airpurifier.x3 | Airdog X3 Air Purifier | unconfirmed |  |
 | WiFi | airdog.airpurifier.x5 | Airdog X5 Air Purifier | unconfirmed |  |
 | WiFi | airdog.airpurifier.x7sm | Airdog X7s Air Purifier | unconfirmed |  |
