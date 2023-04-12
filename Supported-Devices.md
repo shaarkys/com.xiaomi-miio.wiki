@@ -30,8 +30,22 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | airdog.airpurifier.x3 | Airdog X3 Air Purifier | unconfirmed |  |
 | WiFi | airdog.airpurifier.x5 | Airdog X5 Air Purifier | unconfirmed |  |
 | WiFi | airdog.airpurifier.x7sm | Airdog X7s Air Purifier | unconfirmed |  |
-| WiFi | zhimi.airpurifier.mb3 | Air Purifier 3H | works |  |
-| WiFi | zhimi.airpurifier.mb4 | Air Purifier 3C | works | Setting favorite level doesnt work |
+| WiFi | zhimi.airpurifier.ma4 | Air Purifier 3 | works | Use Advanced Air Purifier driver | 
+| WiFi | zhimi.airpurifier.mb3 | Air Purifier 3H | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airpurifier.mb3a | Air Purifier 3H | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.mb3a | Air Purifier 3H | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airpurifier.va1 | Airpurifier Pro H | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airpurifier.vb2 | Airpurifier Pro H | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airpurifier.mb4 | Air Purifier 3C | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.mb4a | Air Purifier 3C | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.mb5 | Air Purifier 4 | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.mb5a | Air Purifier 4 | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.va2 | Air Purifier 4 Pro | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.va4 | Air Purifier 4 Pro | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.vb4 | Air Purifier 4 Pro | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airpurifier.rma1 | Air Purifier 4 Lite | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airp.rmb1 | Air Purifier 4 Lite | works | Use Advanced Air Purifier driver |
+| WiFi | zhimi.airpurifier.za1 | Smartmi Air Purifier | works | Use Advanced Air Purifier driver |
 
 ### Humidifiers
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
