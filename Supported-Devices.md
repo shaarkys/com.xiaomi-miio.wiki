@@ -113,16 +113,16 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a62 | RoboRock Vacuum S7 Pro Ultra | unconfirmed | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | unconfirmed | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | unconfirmed | |
-| WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop | works| use Dreame Bot L10 Pro / Xiaomi Vacuum 1T driver |
+| WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop | unsupported | |
 | WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C | unconfirmed | Use Xiaomi Mijia Vacuum 1C driver |
-| WiFi | dreame.vacuum.p2008 | Dreame Robot Vacuum-Mop F9 | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2009 | Dreame Robot Vacuum D9 | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2028 | Dreame Bot Z10 Pro | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2041o | Mi Robot Vacuum-Mop 2 Pro+ | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2150a | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2150o | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2029 | Dreame Bot L10 Pro | unconfirmed | Use Advanced Dreame driver |
-| WiFi | dreame.vacuum.p2041 | Xiaomi Vacuum 1T | unconfirmed | Use Advanced Dreame driver |
+| WiFi | dreame.vacuum.p2008 | Dreame Robot Vacuum-Mop F9 | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.p2009 | Dreame Robot Vacuum D9 | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.p2028 | Dreame Bot Z10 Pro | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.p2041o | Mi Robot Vacuum-Mop 2 Pro+ | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.p2150a | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.p2150o | Mi Robot Vacuum-Mop 2 Ultra | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.p2029 | Dreame Bot L10 Pro | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.p2041 | Xiaomi Vacuum 1T | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | viomi.vacuum.v7 | Viomi Vacuum | unconfirmed | |
 | WiFi | viomi.vacuum.v8 | Viomi Vacuum | unconfirmed | |
 
