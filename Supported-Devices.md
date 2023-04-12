@@ -66,13 +66,13 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
 | WiFi | dmaker.fan.p5 | DMaker Fan 1X | works | Use Basic Dmaker Fan driver |
-| WiFi | dmaker.fan.1c | Mi Smart Standing Fan 2 Lite | works | Use Advanced Mi Smart Standing Fan driver |
-| WiFi | dmaker.fan.p9 | Mi Smart Tower Fan | works| Use Advanced Mi Smart Standing Fan driver |
-| WiFi | dmaker.fan.p10 | Mi Smart Standing Fan 2 | works| Use Advanced Mi Smart Standing Fan driver |
-| WiFi | dmaker.fan.p11 | Mi Smart Standing Fan Pro | works| Use Advanced Mi Smart Standing Fan driver |
-| WiFi | dmaker.fan.p15 | Mi Smart Standing Fan Pro EU | works| Use Advanced Mi Smart Standing Fan driver |
-| WiFi | dmaker.fan.p18 | Mi Smart Fan 2 | works| Use Advanced Mi Smart Standing Fan driver |
-| WiFi | dmaker.fan.p33 | Mi Smart Standing Fan 2 Pro | works| Use Advanced Mi Smart Standing Fan driver |
+| WiFi | dmaker.fan.1c | Mi Smart Standing Fan 2 Lite | works | Use Advanced Mi Smart Standing Fan MIoT driver |
+| WiFi | dmaker.fan.p9 | Mi Smart Tower Fan | works| Use Advanced Mi Smart Standing Fan MIoT driver |
+| WiFi | dmaker.fan.p10 | Mi Smart Standing Fan 2 | works| Use Advanced Mi Smart Standing Fan MIoT driver |
+| WiFi | dmaker.fan.p11 | Mi Smart Standing Fan Pro | works| Use Advanced Mi Smart Standing Fan MIoT driver |
+| WiFi | dmaker.fan.p15 | Mi Smart Standing Fan Pro EU | works| Use Advanced Mi Smart Standing Fan MIoT driver |
+| WiFi | dmaker.fan.p18 | Mi Smart Fan 2 | works| Use Advanced Mi Smart Standing Fan MIoT driver |
+| WiFi | dmaker.fan.p33 | Mi Smart Standing Fan 2 Pro | works| Use Advanced Mi Smart Standing Fan MIoT driver |
 | WiFi | zhimi.fan.v2 | Smartmi DC Pedestal Fan v2 | works | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.v3 | Smartmi DC Pedestal Fan v3 | works | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.sa1 | Mi Standing Fan | works | Use Advanced Zhimi Fan driver |
