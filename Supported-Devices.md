@@ -82,7 +82,7 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | zhimi.fan.za1 | Smartmi Inverter Pedestal Fan | works | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.za3 | Smartmi Standing Fan 2 | works | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.za4 | Smartmi Standing Fan 2S | works | Use Advanced Zhimi Fan driver |
-| WiFi | zhimi.fan.za5 | Smartmi Standing Fan 3 | works | Use device specific driver |
+| WiFi | zhimi.fan.za5 | Smartmi Standing Fan 3 | works | Use Smartmi Standing Fan 3 specific driver |
 
 ### Vacuum cleaners
 See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners) for specific details on vacuum cleaner flow cards.
