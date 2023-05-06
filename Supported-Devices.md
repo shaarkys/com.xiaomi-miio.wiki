@@ -62,8 +62,10 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | deerma.humidifier.jsq | Humidifier JSQ | works | use Mijia Smart Sterilization Humidifier JSQ / JSQ1 / MJJSQ driver |
 | WiFi | deerma.humidifier.jsq1 | Humidifier JSQ1 | works | use Mijia Smart Sterilization Humidifier JSQ / JSQ1 / MJJSQ driver |
 | WiFi | deerma.humidifier.mjjsq | Humidifier MJJSQ | works | use Mijia Smart Sterilization Humidifier JSQ / JSQ1 / MJJSQ driver |
-| WiFi | deerma.humidifier.jsq4 | Humidifier JSQ4 | works|  |
-| WiFi | deerma.humidifier.jsq5 | Humidifier JSQ5 | works|  |
+| WiFi | deerma.humidifier.jsq4 | Mi Smart Antibacterial Humidifier JSQ4 | works | Use Mi Smart Antibacterial Humidifier MIoT driver |
+| WiFi | deerma.humidifier.jsq5 | Mi Smart Antibacterial Humidifier JSQ5 | works | Use Mi Smart Antibacterial Humidifier MIoT driver |
+| WiFi | deerma.humidifier.jsqs | Mi Smart Antibacterial Humidifier JSQS | works | Use Mi Smart Antibacterial Humidifier MIoT driver |
+| WiFi | deerma.humidifier.jsq2w | Mi Smart Antibacterial Humidifier JSQ2W | works | Use Mi Smart Antibacterial Humidifier MIoT driver |
 | WiFi | leshow.humidifier.jsq1 | Humidifier Pro| works | Use Xiaomi Humidifier Pro driver |
 | WiFi | shuii.humidifier.jsq001 | Humidifier JSQ001 | unconfirmed |  |
 
