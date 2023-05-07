@@ -50,6 +50,8 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 | WiFi | zhimi.airpurifier.za1 | Smartmi Air Purifier | works | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | dmaker.airfresh.t2017 | Mi Air Purifier (MJXFJ-300-G1) | works | Use Mi Air Purifier MJXFJ-300-G1 / MJXFJ-150-A1 driver |
 | WiFi | dmaker.airfresh.a1 | Mi Air Purifier (MJXFJ-150-A1) | works | Use Mi Air Purifier MJXFJ-300-G1 / MJXFJ-150-A1 driver |
+| WiFi | zhimi.airfresh.va2 | Smartmi Fresh Air System VA2 | works | Use Smartmi Fresh Air System driver |
+| WiFi | zhimi.airfresh.va4 | Smartmi Fresh Air System VA4 | works | Use Smartmi Fresh Air System driver |
 
 ### Humidifiers
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
