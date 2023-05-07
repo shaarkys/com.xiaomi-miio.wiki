@@ -8,9 +8,9 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 ### Air Monitors
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
-| WiFi | zhimi.airmonitor.v1 | Mi Air Quality Monitor | works |  |
-| WiFi | cgllc.airmonitor.b1 | Mi Air Quality Monitor gen2 | works |  |
-| WiFi | cgllc.airmonitor.s1 | Mi ClearGrass Air Detector | works |  |
+| WiFi | zhimi.airmonitor.v1 | Mi Air Quality Monitor | works | Use Mi Air Quality Monitor driver |
+| WiFi | cgllc.airmonitor.b1 | Mi Air Quality Monitor gen2 | works | Use Mi Air Quality Monitor driver |
+| WiFi | cgllc.airmonitor.s1 | Mi ClearGrass Air Detector | works | Use Mi Air Quality Monitor driver |
 
 ### Air Purifiers
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
