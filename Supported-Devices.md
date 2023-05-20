@@ -9,6 +9,16 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 * [Air Monitors](#air-monitors)
 * [Air Purifiers](#air-purifiers)
 * [Humidifiers](#humidifiers)
+* [Fans](#fans)
+* [Vacuum Cleaners](#vacuum-cleaners)
+* [Pet Water Dispensers](#pet-water-dispensers)
+* [Air Fryers](#air-fryers)
+* [Lights](#lights)
+* [Plugs * Switches](#plugs-and-switches)
+* [Gateways](#gateways)
+* [Buttons](#buttons)
+* [Curtains](#curtains)
+* [Sensors](#sensors)
 
 ### Air Monitors
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
