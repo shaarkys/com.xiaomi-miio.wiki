@@ -206,3 +206,20 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | ZigBee subdevice | cube | Mi Aqara Cube | works |  |
 | ZigBee subdevice | sensor_cube.aqgl01 | Mi Aqara Cube | works |  |
 | ZigBee subdevice | sensor_cube | Mi Aqara Cube | works |  |
+
+### Pet Water Dispensers
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
+| WiFi | mmgg.pet_waterer.s1 | Xiaowan Smart Pet Water Dispenser S1 | works | Use Smart Pet Water Dispenser MIoT driver |
+| WiFi | mmgg.pet_waterer.s4 | Xiaowan Smart Pet Water Dispenser S4 | works | Use Smart Pet Water Dispenser MIoT driver |
+| WiFi | mmgg.pet_waterer.wi11 | Xiaowan Smart Pet Water Dispenser S4 | works | Use Smart Pet Water Dispenser MIoT driver |
+
+### Air Fryers
+| **Type** | **Model ID** | **Name** | **Status** | **Comments** |
+|---|---|---|---|---|
+| WiFi | careli.fryer.maf05a | Xiaomi Smart Air Fryer Pro 4L | works | Use Air Fryers MIoT driver |
+| WiFi | careli.fryer.ybaf04 | KitchenMi Smart Air Fryer 6007WAB | works | Use Air Fryers MIoT driver |
+| WiFi | careli.fryer.ybaf03 | KitchenMi Smart Air Fryer 6007WA | works | Use Air Fryers MIoT driver |
+| WiFi | careli.fryer.maf02c | Mi Smart Air Fryer (3.5L) | works | Use Air Fryers MIoT driver |
+| WiFi | careli.fryer.maf07 | Mi Smart Air Fryer (3.5L) | works | Use Air Fryers MIoT driver |
+| WiFi | careli.fryer.maf02 | Mi Smart Air Fryer (3.5L) | works | Use Air Fryers MIoT driver |
