@@ -5,6 +5,9 @@ The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a se
 
 ## List of supported models
 
+### Index
+* [Air Monitors](/#air-monitors)
+
 ### Air Monitors
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
 |---|---|---|---|---|
