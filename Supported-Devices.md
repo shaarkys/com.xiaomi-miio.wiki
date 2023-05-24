@@ -150,6 +150,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | dreame.vacuum.p2041 | Xiaomi Vacuum 1T | unconfirmed | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | viomi.vacuum.v7 | Viomi Vacuum | unconfirmed | |
 | WiFi | viomi.vacuum.v8 | Viomi Vacuum | unconfirmed | |
+| WiFi | roidmi.vacuum.v60 | Roidmi Eve | works | Use Roidmi Vacuum Cleaner MIoT driver |
+| WiFi | roidmi.vacuum.v66 | Roidmi Eva | works | Use Roidmi Vacuum Cleaner MIoT driver |
 
 ### Pet Water Dispensers
 | **Type** | **Model ID** | **Name** | **Status** | **Comments** |
