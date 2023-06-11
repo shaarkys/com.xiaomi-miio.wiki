@@ -203,6 +203,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | lumi.gateway.v2 | Xiaomi Gateway v1 | works |  |
 | WiFi | lumi.gateway.v3 | Xiaomi Gateway v2 | works |  |
 | WiFi | lumi.gateway.mcn001 | Xiaomi Smart Home Hub 2 | doesnt work | no status updates are received for ZigBee subdevices |
+| WiFi |  lumi.gateway.mgl03 | Xiaomi Smart Home Hub 3 | doesnt work | no status updates are received for ZigBee subdevices |
 | WiFi | lumi.acpartner.v1 | Aqara Gateway v1 | unconfirmed | Wont work for adding ZigBee subdevices |
 | WiFi | lumi.acpartner.v2 | Aqara Gateway v2 | unconfirmed | Wont work for adding ZigBee subdevices |
 | WiFi | lumi.acpartner.v3 | Aqara Gateway v3 | unconfirmed | Wont work for adding ZigBee subdevices |
