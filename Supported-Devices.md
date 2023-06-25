@@ -18,14 +18,14 @@
 
 ### Air Monitors
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | zhimi.airmonitor.v1 | Mi Air Quality Monitor | Use Mi Air Quality Monitor driver |
 | WiFi | cgllc.airmonitor.b1 | Mi Air Quality Monitor gen2 | Use Mi Air Quality Monitor driver |
 | WiFi | cgllc.airmonitor.s1 | Mi ClearGrass Air Detector | Use Mi Air Quality Monitor driver |
 
 ### Air Purifiers
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | zhimi.airpurifier.v1 | Air Purifier | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.v2 | Air Purifier v2 | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.v3 | Air Purifier v3 | Use Advanced Older Mi Air Purifier driver |
@@ -67,7 +67,7 @@
 
 ### Humidifiers
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | zhimi.humidifier.v1 | Smartmi Humidifier | Use Smartmi Humidifier v1/v2 driver |
 | WiFi | zhimi.humidifier.ca1 | Smartmi Evaporative Humidifier | Use Smartmi Humidifier v1/v2 driver |
 | WiFi | zhimi.humidifier.cb1 | Smartmi Evaporative Humidifier | Use Smartmi Humidifier v1/v2 driver |
@@ -85,7 +85,7 @@
 
 ### Fans
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | dmaker.fan.p5 | DMaker Fan 1X | Use Basic Dmaker Fan driver |
 | WiFi | dmaker.fan.1c | Mi Smart Standing Fan 2 Lite | Use Advanced Mi Smart Standing Fan MIoT driver |
 | WiFi | dmaker.fan.p9 | Mi Smart Tower Fan | Use Advanced Mi Smart Standing Fan MIoT driver |
@@ -104,7 +104,7 @@
 
 ### Heaters
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | zhimi.heater.mc2 | Smart Space Heater S | Use Smart Space/Fan Heater MIoT driver |
 | WiFi | zhimi.heater.za2 | Smart Space Heater 1S | Use Smart Space/Fan Heater MIoT driver |
 | WiFi | leshow.heater.bs1s | Smart Space Heater BS1S | Use Smart Space/Fan Heater MIoT driver |
@@ -113,7 +113,7 @@
 ### Vacuum cleaners
 See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners) for specific details on vacuum cleaner flow cards.
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.c1 | RoboRock Vacuum C1 | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | Use Advanced Roborock driver |
@@ -161,14 +161,14 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 
 ### Pet Water Dispensers
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | mmgg.pet_waterer.s1 | Xiaowan Smart Pet Water Dispenser S1 | Use Smart Pet Water Dispenser MIoT driver |
 | WiFi | mmgg.pet_waterer.s4 | Xiaowan Smart Pet Water Dispenser S4 | Use Smart Pet Water Dispenser MIoT driver |
 | WiFi | mmgg.pet_waterer.wi11 | Xiaowan Smart Pet Water Dispenser S4 | Use Smart Pet Water Dispenser MIoT driver |
 
 ### Air Fryers
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | careli.fryer.maf05a | Xiaomi Smart Air Fryer Pro 4L | Use Air Fryers MIoT driver |
 | WiFi | careli.fryer.ybaf04 | KitchenMi Smart Air Fryer 6007WAB | Use Air Fryers MIoT driver |
 | WiFi | careli.fryer.ybaf03 | KitchenMi Smart Air Fryer 6007WA | Use Air Fryers MIoT driver |
@@ -178,7 +178,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 
 ### Lights
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | philips.light.sread1 | Eyecare Lamp 2 | Use Philips Eyecare Lamp driver |
 | WiFi | philips.light.bulb | Philips Light Bulb | Use Philips Lights Generic driver |
 | WiFi | philips.light.candle | Philips Candle | Use Philips Lights Generic driver |
@@ -190,7 +190,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 
 ### Plugs and switches
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | chuangmi.plug.m1 | Mi Smart Plug WiFi | Use Mi Smart Plug driver |
 | WiFi | chuangmi.plug.v1 | Mi Smart Plug With USB WiFi | Use Mi Smart Plug With 1 or 2 USB driver |
 | WiFi | chuangmi.plug.v3 | Mi Smart Plug With 2 USB WiFi | Use Mi Smart Plug With 1 or 2 USB driver |
@@ -210,7 +210,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 
 ### Gateways
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | WiFi | lumi.gateway.v2 | Xiaomi Gateway v1 |  |
 | WiFi | lumi.gateway.v3 | Xiaomi Gateway v2 |  |
 | WiFi | lumi.gateway.mcn001 | Xiaomi Smart Home Hub 2 | doesnt work, no status updates are received for ZigBee subdevices |
@@ -221,21 +221,21 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 
 ### Buttons
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | ZigBee subdevice | sensor_switch.aq2 | Aqara Wireless Button |  |
 | ZigBee subdevice | sensor_switch.aq3 | Aqara Wireless Button (Advanced) |  |
 | ZigBee subdevice | sensor_switch | Aqara Wireless Button |  |
 
 ### Curtains
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | ZigBee subdevice | curtain | Aqara Curtain Motor |  |
 | ZigBee subdevice | curtain.hagl04 | Aqara Curtain Motor |  |
 | ZigBee subdevice | curtain.aq2 | Aqara Roller Shade Controller |  |
 
 ### Sensors
 | **Type** | **Model ID** | **Name** | **Comments** |
-|---|---|---|---|---|
+|---|---|---|---|
 | ZigBee subdevice | sensor_magnet.aq2 | Aqara Magnet Sensor |  |
 | ZigBee subdevice | sensor_motion.aq2 | Aqara Motion Sensor |  |
 | ZigBee subdevice | weather.v1 | Aqara Temperature & Humidity Sensor |  |
