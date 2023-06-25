@@ -10,7 +10,7 @@
 * [Pet Water Dispensers](#pet-water-dispensers)
 * [Air Fryers](#air-fryers)
 * [Lights](#lights)
-* [Plugs * Switches](#plugs-and-switches)
+* [Plugs & Switches](#plugs-and-switches)
 * [Gateways](#gateways)
 * [Buttons](#buttons)
 * [Curtains](#curtains)
