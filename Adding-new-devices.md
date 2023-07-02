@@ -1,4 +1,4 @@
-The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a selection of available devices. Even devices that are identified on the [supported devices page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Supported-Devices) as supported might not fully work properly. If you want support for a specific device you can request it [here](https://github.com/jghaanstra/com.xiaomi-miio/issues) on Github.
+The Xiaomi Mi Home eco system is huge. The Xiaomi Mi Home app only supports a selection of devices. Even devices that are identified on the [supported devices page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Supported-Devices) might not fully work properly. If you want support for a specific device you can request it [here](https://github.com/jghaanstra/com.xiaomi-miio/issues) on Github by submitting an issue.
 
 Do note, as there is no official API the integration of new devices depends on one of these things.
 
@@ -7,3 +7,6 @@ Do note, as there is no official API the integration of new devices depends on o
 3. Access to the physical device (users would need to send me a device)
 
 If neither of these can be fulfilled then integration is not possible.
+
+## Donations
+If you appreciate the work I'm putting into this app, please consider sending me a [donation](https://www.paypal.me/jghaanstra).
