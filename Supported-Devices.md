@@ -114,33 +114,33 @@
 See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners) for specific details on vacuum cleaner flow cards.
 | **Type** | **Model ID** | **Name** | **Comments** |
 |---|---|---|---|
-| WiFi | rockrobo.vacuum.v1 | RoboRock Vacuum v1 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.c1 | RoboRock Vacuum C1 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.1s | RoboRock Vacuum 1S | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.e2 | RoboRock Vacuum E2 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.s4 | RoboRock Vacuum S4 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.t4 | RoboRock Vacuum T4 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.s5 | RoboRock Vacuum S5 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.s5e | RoboRock Vacuum S5 Max | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.s6 | RoboRock Vacuum S6 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.t6 | RoboRock Vacuum T6 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a08 | RoboRock Vacuum S6 Pure | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a09 | RoboRock Vacuum T7 Pro | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a10 | RoboRock Vacuum S6 MaxV | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a11 | RoboRock Vacuum T7 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a14 | RoboRock Vacuum T7S | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a15 | RoboRock Vacuum S7 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a19 | RoboRock Vacuum S4 Max | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a23 | RoboRock Vacuum Vacuum T7S Plus | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a26 | RoboRock Vacuum G10S Pro | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a27 | RoboRock Vacuum S7 MaxV Ultra | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a29 | RoboRock Vacuum G10 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a34 | RoboRock Vacuum Q5 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a38 | RoboRock Vacuum Q7 Max | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a40 | RoboRock Vacuum Q7 | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a46 | RoboRock Vacuum G10S | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.a62 | RoboRock Vacuum S7 Pro Ultra | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.p5 | RoboRock Vacuum P5 | |
+| WiFi | rockrobo.vacuum.v1 | Roborock Vacuum v1 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.c1 | Roborock Vacuum C1 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.1s | Roborock Vacuum 1S | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.e2 | Roborock Vacuum E2 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s4 | Roborock Vacuum S4 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.t4 | Roborock Vacuum T4 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s5 | Roborock Vacuum S5 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s5e | Roborock Vacuum S5 Max | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.s6 | Roborock Vacuum S6 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.t6 | Roborock Vacuum T6 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a08 | Roborock Vacuum S6 Pure | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a09 | Roborock Vacuum T7 Pro | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a10 | Roborock Vacuum S6 MaxV | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a11 | Roborock Vacuum T7 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a14 | Roborock Vacuum T7S | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a15 | Roborock Vacuum S7 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a19 | Roborock Vacuum S4 Max | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a23 | Roborock Vacuum Vacuum T7S Plus | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a26 | Roborock Vacuum G10S Pro | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a27 | Roborock Vacuum S7 MaxV Ultra | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a29 | Roborock Vacuum G10 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a34 | Roborock Vacuum Q5 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a38 | Roborock Vacuum Q7 Max | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a40 | Roborock Vacuum Q7 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a46 | Roborock Vacuum G10S | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a62 | Roborock Vacuum S7 Pro Ultra | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.p5 | Roborock Vacuum P5 | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | |
 | WiFi | mijia.vacuum.v1 | Xiaomi Mijia G1 Robot Vacuum Mop v1 | Use Mija Vacuum Cleaner MIoT driver |
 | WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop v2 | Use Mija Vacuum Cleaner MIoT driver |
