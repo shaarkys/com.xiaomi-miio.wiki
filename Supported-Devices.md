@@ -141,6 +141,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a46 | Roborock Vacuum G10S | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a62 | Roborock Vacuum S7 Pro Ultra | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a70 | Roborock Vacuum S8 Pro Ultra | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a75 | Roborock Revo Q | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.p5 | Roborock Vacuum P5 | |
 | WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | |
 | WiFi | mijia.vacuum.v1 | Xiaomi Mijia G1 Robot Vacuum Mop v1 | Use Mija Vacuum Cleaner MIoT driver |
