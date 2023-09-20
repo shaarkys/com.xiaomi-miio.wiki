@@ -147,6 +147,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | mijia.vacuum.v1 | Xiaomi Mijia G1 Robot Vacuum Mop v1 | Use Mija/Ijai Vacuum Cleaner MIoT driver |
 | WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop v2 | Use Mija/Ijai Vacuum Cleaner MIoT driver |
 | WiFi | mijia.vacuum.v3 | Mi Robot Vacuum-Mop Essential | Use Mija/Ijai Vacuum Cleaner MIoT driver |
+| WiFi | mijia.vacuum.b108za | Mi Robot Vacuum-Mop 2S | Use Mija/Ijai Vacuum Cleaner MIoT driver |
+| WiFi | mijia.vacuum.b108zb | Mi Robot Vacuum-Mop 3S | Use Mija/Ijai Vacuum Cleaner MIoT driver |
 | WiFi | dreame.vacuum.mc1808 | Mijia Vacuum 1C | Use Xiaomi Mijia Vacuum 1C driver |
 | WiFi | dreame.vacuum.p2008 | Dreame Robot Vacuum-Mop F9 | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | dreame.vacuum.p2009 | Dreame Robot Vacuum D9 | Use Advanced Dreame Vacuum Cleaner MIoT driver |
