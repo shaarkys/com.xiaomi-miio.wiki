@@ -7,7 +7,7 @@
 * [Fans](#fans)
 * [Heaters](#heaters)
 * [Vacuum Cleaners](#vacuum-cleaners)
-* [Pet Water Dispensers & Feeders](#pet-water-dispensers-feeders)
+* [Pet Water Dispensers & Feeders](#pet-water-dispensers--feeders)
 * [Air Fryers](#air-fryers)
 * [Lights](#lights)
 * [Plugs & Switches](#plugs-and-switches)
