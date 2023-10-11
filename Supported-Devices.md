@@ -7,7 +7,7 @@
 * [Fans](#fans)
 * [Heaters](#heaters)
 * [Vacuum Cleaners](#vacuum-cleaners)
-* [Pet Water Dispensers](#pet-water-dispensers)
+* [Pet Water Dispensers & Feeders](#pet-water-dispensers-feeders)
 * [Air Fryers](#air-fryers)
 * [Lights](#lights)
 * [Plugs & Switches](#plugs-and-switches)
@@ -182,12 +182,15 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | xiaomi.vacuum.b106eu | Xiaomi Robot Vacuum S12 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.b112 | Xiaomi Robot Vacuum E10 | Xiaomi Vacuum Cleaner MIoT driver |
 
-### Pet Water Dispensers
+### Pet Water Dispensers & Feeders
 | **Type** | **Model ID** | **Name** | **Comments** |
 |---|---|---|---|
 | WiFi | mmgg.pet_waterer.s1 | Xiaowan Smart Pet Water Dispenser S1 | Use Smart Pet Water Dispenser MIoT driver |
 | WiFi | mmgg.pet_waterer.s4 | Xiaowan Smart Pet Water Dispenser S4 | Use Smart Pet Water Dispenser MIoT driver |
 | WiFi | mmgg.pet_waterer.wi11 | Xiaowan Smart Pet Water Dispenser S4 | Use Smart Pet Water Dispenser MIoT driver |
+| WiFi | mmgg.feeder.fi1 | Xiaomi Smart Pet Food Feeder | Use Smart Pet Food Feeder MIoT driver |
+| WiFi | mmgg.feeder.inland | Xiaomi Smart Pet Food Feeder? | Use Smart Pet Food Feeder MIoT driver |
+| WiFi | mmgg.feeder.spec | Xiaowan Smart Pet Feeder | Use Smart Pet Food Feeder MIoT driver |
 
 ### Air Fryers
 | **Type** | **Model ID** | **Name** | **Comments** |
