@@ -223,6 +223,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | chuangmi.plug.m1 | Mi Smart Plug WiFi | Use Mi Smart Plug driver |
 | WiFi | chuangmi.plug.v1 | Mi Smart Plug With USB WiFi | Use Mi Smart Plug With 1 or 2 USB driver |
 | WiFi | chuangmi.plug.v3 | Mi Smart Plug With 2 USB WiFi | Use Mi Smart Plug With 1 or 2 USB driver |
+| WiFi | chuangmi.plug.hmi206 | Mi Smart Plug WiFi | Use Mi Smart Plug driver |
 | WiFi | qmi.powerstrip.v1 | Mi Power Strip v1 | Use Chingmi Smart Power Strip driver |
 | WiFi | zimi.powerstrip.v2 | Mi Power Strip v2 |  |
 | ZigBee subdevice | remote.b186acn01 | Aqara Wireless Wall Single Switch (Advanced) |  |
