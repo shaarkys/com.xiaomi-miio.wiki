@@ -111,6 +111,7 @@
 | WiFi | zhimi.heater.za2 | Smart Space Heater 1S | Use Smart Space/Fan Heater MIoT driver |
 | WiFi | leshow.heater.bs1s | Smart Space Heater BS1S | Use Smart Space/Fan Heater MIoT driver |
 | WiFi | zhimi.heater.nb1 | Smartmi Smart Fan Heater | Use Smart Space/Fan Heater MIoT driver |
+| WiFi | zhimi.heater.zb1a | Smartmi Smart Fan Heater | Use Smart Space/Fan Heater MIoT driver |
 
 ### Vacuum cleaners
 See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners) for specific details on vacuum cleaner flow cards.
