@@ -181,6 +181,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | dreame.vacuum.r2228o | Dreame Bot L10s Ultra | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | dreame.vacuum.r2209 | Xiaomi/Dreame Robot Vacuum X10 | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | dreame.vacuum.p2114a | Xiaomi/Dreame Robot Vacuum X10+ | Use Advanced Dreame Vacuum Cleaner MIoT driver |
+| WiFi | dreame.vacuum.r2211o | Xiaomi/Dreame Robot Vacuum S10+ | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | viomi.vacuum.v7 | Viomi Vacuum | |
 | WiFi | viomi.vacuum.v8 | Viomi Vacuum | |
 | WiFi | roidmi.vacuum.v60 | Roidmi Eve | Use Roidmi Vacuum Cleaner MIoT driver |
