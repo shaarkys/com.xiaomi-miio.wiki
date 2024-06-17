@@ -143,6 +143,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a38 | Roborock Vacuum Q7 Max | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a40 | Roborock Vacuum Q7 | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a46 | Roborock Vacuum G10S | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.a51 | Roborock Vacuum S8 | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a62 | Roborock Vacuum S7 Pro Ultra | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a65 | Roborock Vacuum S7 Max Ultra | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a70 | Roborock Vacuum S8 Pro Ultra | Use Advanced Roborock driver |
