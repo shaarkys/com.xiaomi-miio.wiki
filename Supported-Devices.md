@@ -9,6 +9,7 @@
 * [Vacuum Cleaners](#vacuum-cleaners)
 * [Pet Water Dispensers & Feeders](#pet-water-dispensers--feeders)
 * [Air Fryers](#air-fryers)
+* [Clothes Dry Rack](#clothes-dry-rack)
 * [Lights](#lights)
 * [Plugs & Switches](#plugs-and-switches)
 * [Gateways](#gateways)
@@ -214,6 +215,12 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | careli.fryer.maf02c | Mi Smart Air Fryer (3.5L) | Use Air Fryers MIoT driver |
 | WiFi | careli.fryer.maf07 | Mi Smart Air Fryer (3.5L) | Use Air Fryers MIoT driver |
 | WiFi | careli.fryer.maf02 | Mi Smart Air Fryer (3.5L) | Use Air Fryers MIoT driver |
+
+### Clothes Dry Rack
+| **Type** | **Model ID** | **Name** | **Comments** |
+|---|---|---|---|
+| WiFi | hyd.airer.znlyj4 | Mijia Smart Clothes Drying Rack | Use Mijia Smart Clothes Drying Rack MIoT driver |
+
 
 ### Lights
 | **Type** | **Model ID** | **Name** | **Comments** |
