@@ -75,7 +75,8 @@
 | WiFi | zhimi.humidifier.ca1 | Smartmi Evaporative Humidifier | Use Smartmi Humidifier v1/v2 driver |
 | WiFi | zhimi.humidifier.cb1 | Smartmi Evaporative Humidifier | Use Smartmi Humidifier v1/v2 driver |
 | WiFi | zhimi.humidifier.cb2 | Smartmi Evaporative Humidifier | Use Smartmi Humidifier v1/v2 driver |
-| WiFi | zhimi.humidifier.ca4 | Smartmi Evaporative Humidifier v2 | Use Smartmi Evaporative Humidifier v2 MIoT driver |
+| WiFi | zhimi.humidifier.ca4 | Smartmi Evaporative Humidifier v2 | Use Smartmi Humidifier MIoT driver |
+| WiFi | zhimi.humidifier.jd1 | Smartmi Humidifier Rainforest | Use Smartmi Humidifier MIoT driver |
 | WiFi | xiaomi.humidifier.airmx | Mijia Mistless Humidifier 3 Pro | Use Xiaomi/Mijia Humidifier MIoT driver |
 | WiFi | deerma.humidifier.jsq | Humidifier JSQ | use Mijia Smart Sterilization Humidifier JSQ / JSQ1 / MJJSQ driver |
 | WiFi | deerma.humidifier.jsq1 | Humidifier JSQ1 | use Mijia Smart Sterilization Humidifier JSQ / JSQ1 / MJJSQ driver |
