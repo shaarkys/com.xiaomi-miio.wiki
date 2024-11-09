@@ -191,10 +191,11 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | viomi.vacuum.v8 | Viomi Vacuum | |
 | WiFi | roidmi.vacuum.v60 | Roidmi Eve | Use Roidmi Vacuum Cleaner MIoT driver |
 | WiFi | roidmi.vacuum.v66 | Roidmi Eva | Use Roidmi Vacuum Cleaner MIoT driver |
+| WiFi | xiaomi.vacuum.b112 | Xiaomi Robot Vacuum E10 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.b112gl | Xiaomi Robot Vacuum E12 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.b106eu | Xiaomi Robot Vacuum S12 | Xiaomi Vacuum Cleaner MIoT driver |
-| WiFi | xiaomi.vacuum.b106eu | Xiaomi Robot Vacuum S12 | Xiaomi Vacuum Cleaner MIoT driver |
-| WiFi | xiaomi.vacuum.b112 | Xiaomi Robot Vacuum E10 | Xiaomi Vacuum Cleaner MIoT driver |
+| WiFi | xiaomi.vacuum.c101 | Xiaomi Self-Cleaning Vacuum Robot 2 C101 | Xiaomi Vacuum Cleaner MIoT driver |
+| WiFi | xiaomi.vacuum.c102gl | Xiaomi Robot Vacuum X20+ | Xiaomi Vacuum Cleaner MIoT driver |
 
 ### Pet Water Dispensers & Feeders
 | **Type** | **Model ID** | **Name** | **Comments** |
