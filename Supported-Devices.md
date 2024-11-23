@@ -3,7 +3,7 @@
 ### Index
 * [Air Monitors](#air-monitors)
 * [Air Purifiers](#air-purifiers)
-* [Humidifiers](#humidifiers)
+* [(De)Humidifiers](#humidifiers)
 * [Fans](#fans)
 * [Heaters](#heaters)
 * [Vacuum Cleaners](#vacuum-cleaners)
@@ -87,6 +87,7 @@
 | WiFi | deerma.humidifier.jsq2w | Mi Smart Antibacterial Humidifier JSQ2W | Use Mi Smart Antibacterial Humidifier MIoT driver |
 | WiFi | leshow.humidifier.jsq1 | Humidifier Pro| Use Xiaomi Humidifier Pro driver |
 | WiFi | shuii.humidifier.jsq001 | Humidifier JSQ001 |  |
+| WiFi | dmaker.derh.22ht | Xiaomi Smart Dehumidifier | Use Xiaomi Smart Dehumidifier MIoT driver |
 
 ### Fans
 | **Type** | **Model ID** | **Name** | **Comments** |
