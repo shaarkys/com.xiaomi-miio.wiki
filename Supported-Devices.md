@@ -102,15 +102,12 @@
 | WiFi | dmaker.fan.p33 | Mi Smart Standing Fan 2 Pro | Use Advanced Mi Smart Standing Fan MIoT driver |
 | WiFi | dmaker.fan.p44 | Mi Smart Evaporative Cooling Fan | Use Advanced Mi Smart Standing Fan MIoT driver |
 | WiFi | xiaomi.fan.p45 | Xiaomi Smart Tower Fan 2 | Use Advanced Mi Smart Standing Fan MIoT driver |
-
 | WiFi | zhimi.fan.v2 | Smartmi DC Pedestal Fan v2 | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.v3 | Smartmi DC Pedestal Fan v3 | Use Advanced Zhimi Fan driver |
-
 | WiFi | zhimi.fan.sa1 | Mi Standing Fan | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.za1 | Smartmi Inverter Pedestal Fan | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.za3 | Smartmi Standing Fan 2 | Use Advanced Zhimi Fan driver |
 | WiFi | zhimi.fan.za4 | Smartmi Standing Fan 2S | Use Advanced Zhimi Fan driver |
-
 | WiFi | zhimi.fan.za5 | Smartmi Standing Fan 3 | Use Smartmi Standing Fan 3 specific driver |
 
 ### Heaters
