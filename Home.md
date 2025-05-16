@@ -5,7 +5,7 @@ Use Homey to control WiFi devices which connect trough the Xiaomi Mi Home app. Y
 Xiaomi does not officially support controlling devices from outside the Mi Home app. Additional steps are required for pairing these devices with Homey that require some technical knowledge. It also means not all available devices are supported. Also be aware that Xiaomi can make changes to it's eco system at any time resulting in Homey not being able to control these devices anymore.
 
 ## Adding miIO devices
-For Homey to be able to communicate with devices over the miIO protocol a unique device token needs to be obtained. In some cases technical knowledge is needed for retrieving these tokens. See the instructions [here](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Obtain-token) on retrieving device tokens.
+For Homey to be able to communicate with devices over the miIO protocol a unique device token needs to be obtained. In some cases technical knowledge is needed for retrieving these tokens. See the instructions [here](https://github.com/shaarkys/com.xiaomi-miio/wiki/Obtain-token) on retrieving device tokens.
 
 ## (Un)supported devices
 As mentioned not all available devices are supported. [Here](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Supported-Devices) is a list of identified devices that should work. If you want support for a specific device please read [this](https://github.com/shaarkys/com.xiaomi-miio/wiki/Adding-new-devices).
