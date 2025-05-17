@@ -200,6 +200,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | xiaomi.vacuum.b106eu | Xiaomi Robot Vacuum S12 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.c101 | Xiaomi Self-Cleaning Vacuum Robot 2 C101 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.c102gl | Xiaomi Robot Vacuum X20+ | Xiaomi Vacuum Cleaner MIoT driver |
+| WiFi | xiaomi.vacuum.d109gl | Xiaomi Robot Vacuum X20 Max | Xiaomi Vacuum Cleaner MIoT driver |
 
 ### Pet Water Dispensers & Feeders
 | **Type** | **Model ID** | **Name** | **Comments** |
