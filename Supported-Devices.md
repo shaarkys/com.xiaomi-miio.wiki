@@ -214,7 +214,6 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | mmgg.feeder.inland | Xiaomi Smart Pet Food Feeder? | Use Smart Pet Food Feeder MIoT driver |
 | WiFi | mmgg.feeder.spec | Xiaowan Smart Pet Feeder | Use Smart Pet Food Feeder MIoT driver |
 | WiFi | xiaomi.feeder.pi2001 | Xiaomi Smart Pet Food Feeder 2 | Use Smart Pet Food Feeder MIoT driver |
-| WiFi | xiaomi.feeder.iv2001| Xiaomi Smart Pet Food Feeder 2 CN | Use Smart Pet Food Feeder MIoT driver |
 
 ### Air Fryers
 | **Type** | **Model ID** | **Name** | **Comments** |
