@@ -210,7 +210,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | mmgg.pet_waterer.s1 | Xiaowan Smart Pet Water Dispenser S1 | Use Smart Pet Water Dispenser MIoT driver |
 | WiFi | mmgg.pet_waterer.s4 | Xiaowan Smart Pet Water Dispenser S4 | Use Smart Pet Water Dispenser MIoT driver |
 | WiFi | mmgg.pet_waterer.wi11 | Xiaowan Smart Pet Water Dispenser S4 | Use Smart Pet Water Dispenser MIoT driver |
-| WiFi | xiaomi.pet_waterer.iv02| Xiaomi Smart Pet Fountain 2 | Use Xiaomi Smart Pet Fountain |
+| WiFi | xiaomi.pet_waterer.iv02| Xiaomi Smart Pet Fountain 2 | Use Xiaomi Smart Pet Fountain (on/off will not work) |
 | WiFi | mmgg.feeder.fi1 | Xiaomi Smart Pet Food Feeder | Use Smart Pet Food Feeder MIoT driver |
 | WiFi | mmgg.feeder.inland | Xiaomi Smart Pet Food Feeder? | Use Smart Pet Food Feeder MIoT driver |
 | WiFi | mmgg.feeder.spec | Xiaowan Smart Pet Feeder | Use Smart Pet Food Feeder MIoT driver |
