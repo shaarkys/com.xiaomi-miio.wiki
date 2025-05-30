@@ -307,4 +307,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 
 
 ## List of NOT supported models
+
+### Sensors
+| **Type** | **Model ID** | **Name** | **Comments** |
+|---|---|---|---|
 | WiFi | xiaomi.feeder.iv2001| Xiaomi Smart Pet Food Feeder 2 | Requires cloud operations / not controllable locally |
