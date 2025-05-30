@@ -304,3 +304,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | ZigBee subdevice | cube | Mi Aqara Cube |  |
 | ZigBee subdevice | sensor_cube.aqgl01 | Mi Aqara Cube |  |
 | ZigBee subdevice | sensor_cube | Mi Aqara Cube |  |
+
+
+## List of NOT supported models
+| WiFi | xiaomi.feeder.iv2001| Xiaomi Smart Pet Food Feeder 2 | Requires cloud operations / not controllable locally |
