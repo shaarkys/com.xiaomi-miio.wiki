@@ -1,4 +1,5 @@
 ## List of supported models
+(for **not** supported devices, see [link](https://github.com/shaarkys/com.xiaomi-miio/wiki/Supported-Devices#list-of-not-supported-models) )
 
 ### Index
 * [Air Monitors](#air-monitors)
