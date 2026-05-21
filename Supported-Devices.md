@@ -63,6 +63,7 @@
 | WiFi | zhimi.airpurifier.rma1 | Air Purifier 4 Lite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airp.rmb1 | Air Purifier 4 Lite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airpurifier.za1 | Smartmi Air Purifier | Use Advanced Mi Air Purifier MIoT driver |
+| WiFi | zhimi.airp.za3 | Smartmi Air Purifier 3 | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | dmaker.airfresh.t2017 | Mi Air Purifier (MJXFJ-300-G1) | Use Mi Air Purifier MJXFJ-300-G1 / MJXFJ-150-A1 driver |
 | WiFi | dmaker.airfresh.a1 | Mi Air Purifier (MJXFJ-150-A1) | Use Mi Air Purifier MJXFJ-300-G1 / MJXFJ-150-A1 driver |
 | WiFi | zhimi.airfresh.va2 | Smartmi Fresh Air System VA2 | Use Smartmi Fresh Air System driver |
