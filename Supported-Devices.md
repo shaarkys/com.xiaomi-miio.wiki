@@ -60,6 +60,7 @@
 | WiFi | zhimi.airp.vb4 | Air Purifier 4 Pro | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airp.meb1 | Xiaomi Smart Air Purifier Elite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | xiaomi.airp.cpa4 | Xiaomi Smart Air Purifier 4 Compact | Use Advanced Mi Air Purifier MIoT driver |
+| WiFi | zhimi.airp.cpa4 | Xiaomi Smart Air Purifier 4 Compact | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airpurifier.rma1 | Air Purifier 4 Lite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airp.rmb1 | Air Purifier 4 Lite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airpurifier.za1 | Smartmi Air Purifier | Use Advanced Mi Air Purifier MIoT driver |
