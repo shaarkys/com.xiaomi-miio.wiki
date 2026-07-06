@@ -255,6 +255,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | philips.light.mono1 | Philips Light Bulb Mono | Use Philips Lights Generic driver |
 | WiFi | philips.light.downlight | Philips Down Light | Use Philips Lights Generic driver |
 | WiFi | philips.light.strip5| Philips / Xiaomi Smart Lightstrip Pro | Use Philips / Xiaomi Light Strip driver |
+| WiFi | yeelink.light.lamp22 | Xiaomi Monitor Light Bar S1 | Use Xiaomi Monitor Light Bar S1 MIoT driver |
 
 ### Plugs and switches
 | **Type** | **Model ID** | **Name** | **Comments** |
