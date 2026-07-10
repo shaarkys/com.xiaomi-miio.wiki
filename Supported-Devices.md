@@ -13,6 +13,7 @@
 * [Clothes Dry Rack](#clothes-dry-rack)
 * [Lights](#lights)
 * [Plugs & Switches](#plugs-and-switches)
+* [WiFi Range Extenders](#wifi-range-extenders)
 * [Gateways](#gateways)
 * [Buttons](#buttons)
 * [Curtains](#curtains)
@@ -278,6 +279,13 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | ZigBee subdevice | ctrl_neutral2 | Aqara Smart Wall Double Switch No Neutral |  |
 | ZigBee subdevice | switch_b2lacn02 | Aqara Smart Wall Double Switch No Neutral |  |
 | ZigBee subdevice | relay_c2acn01 | Aqara 2 Channel Relay |  |
+
+### WiFi Range Extenders
+| **Type** | **Model ID** | **Name** | **Comments** |
+|---|---|---|---|
+| WiFi | xiaomi.repeater.v2 | Xiaomi Mi WiFi Repeater 2 | Use Xiaomi WiFi Range Extender driver |
+| WiFi | xiaomi.repeater.v3 | Xiaomi Mi WiFi Range Extender Pro | Use Xiaomi WiFi Range Extender driver |
+| WiFi | xiaomi.repeater.rd10m | Xiaomi WiFi Range Extender N300 | Use Xiaomi WiFi Range Extender driver |
 
 ### Gateways
 | **Type** | **Model ID** | **Name** | **Comments** |
