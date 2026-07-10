@@ -164,8 +164,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roborock.vacuum.a72 | Roborock Q5 Pro | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a73 | Roborock Vacuum Q8 Max | Use Advanced Roborock driver |
 | WiFi | roborock.vacuum.a75 | Roborock Revo Q | Use Advanced Roborock driver |
-| WiFi | roborock.vacuum.p5 | Roborock Vacuum P5 | |
-| WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | |
+| WiFi | roborock.vacuum.p5 | Roborock Vacuum P5 | Use Advanced Roborock driver |
+| WiFi | roborock.vacuum.m1s | Mijia Vacuum M1S | Use Advanced Roborock driver |
 | WiFi | mijia.vacuum.v1 | Xiaomi Mijia G1 Robot Vacuum Mop v1 | Use Mija/Ijai Vacuum Cleaner MIoT driver |
 | WiFi | mijia.vacuum.v2 | Xiaomi Mijia G1 Robot Vacuum Mop v2 | Use Mija/Ijai Vacuum Cleaner MIoT driver |
 | WiFi | mijia.vacuum.v3 | Mi Robot Vacuum-Mop Essential | Use Mija/Ijai Vacuum Cleaner MIoT driver |
@@ -200,8 +200,8 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | dreame.vacuum.r2232c | Dreame Bot L10s Prime | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | dreame.vacuum.r2416 | Dreame X40 Ultra | Use Advanced Dreame Vacuum Cleaner MIoT driver |
 | WiFi | dreame.vacuum.r2449 | Dreame X40 Ultra Complete | Use Advanced Dreame Vacuum Cleaner MIoT driver |
-| WiFi | viomi.vacuum.v7 | Viomi Vacuum | |
-| WiFi | viomi.vacuum.v8 | Viomi Vacuum | |
+| WiFi | viomi.vacuum.v7 | Mi Robot Vacuum-Mop P v7 | Use Mi Robot Vacuum-Mop P driver |
+| WiFi | viomi.vacuum.v8 | Mi Robot Vacuum-Mop P v8 | Use Mi Robot Vacuum-Mop P driver |
 | WiFi | roidmi.vacuum.v60 | Roidmi Eve | Use Roidmi Vacuum Cleaner MIoT driver |
 | WiFi | roidmi.vacuum.v66 | Roidmi Eva | Use Roidmi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.b112 | Xiaomi Robot Vacuum E10 | Xiaomi Vacuum Cleaner MIoT driver |
