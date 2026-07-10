@@ -11,4 +11,4 @@ For Homey to be able to communicate with devices over the miIO protocol a unique
 As mentioned not all available devices are supported. [Here](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Supported-Devices) is a list of identified devices that should work. If you want support for a specific device please read [this](https://github.com/shaarkys/com.xiaomi-miio/wiki/Adding-new-devices).
 
 ## Donations
-I enjoy creating apps for Homey and try to support them as best as I can. If you enjoy using my apps a [donation](https://www.paypal.me/bkubesa) in return for the time I put into this is much appreciated.
+I enjoy creating apps for Homey and try to support them as best as I can. If you enjoy using my apps a [donation](https://www.paypal.me/bkubesa) in return for the time I put into this is much appreciated. **Fun fact - do you know that while several devices already succesfully implemented, it was not appreciated with a single donation ?**
