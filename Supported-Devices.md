@@ -104,6 +104,7 @@ For Xiaomi `xiaomi.fan.*` models, use the Advanced Xiaomi Smart Fan MIoT driver 
 | **Type** | **Model ID** | **Name** | **Comments** |
 |---|---|---|---|
 | WiFi | dmaker.fan.p5 | DMaker Fan 1X | Use Basic Dmaker Fan driver |
+| WiFi | dmaker.fan.p8 | Mi Smart Standing Fan 1C (CN) | Use Advanced Mi Smart Standing Fan MIoT driver |
 | WiFi | dmaker.fan.1c | Mi Smart Standing Fan 2 Lite | Use Advanced Mi Smart Standing Fan MIoT driver |
 | WiFi | dmaker.fan.p9 | Mi Smart Tower Fan | Use Advanced Mi Smart Standing Fan MIoT driver |
 | WiFi | dmaker.fan.p10 | Mi Smart Standing Fan 2 | Use Advanced Mi Smart Standing Fan MIoT driver |
