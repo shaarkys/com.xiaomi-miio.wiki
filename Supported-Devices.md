@@ -247,6 +247,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | careli.fryer.maf02c | Mi Smart Air Fryer (3.5L) | Use Air Fryers MIoT driver |
 | WiFi | careli.fryer.maf07 | Mi Smart Air Fryer (3.5L) | Use Air Fryers MIoT driver |
 | WiFi | careli.fryer.maf02 | Mi Smart Air Fryer (3.5L) | Use Air Fryers MIoT driver |
+| WiFi | xiaomi.fryer.maf65 | Xiaomi Smart Air Fryer 6.5L | Use Air Fryers MIoT driver |
 
 ### Rice Cookers
 | **Type** | **Model ID** | **Name** | **Comments** |
