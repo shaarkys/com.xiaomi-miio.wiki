@@ -44,9 +44,9 @@
 | WiFi | zhimi.airpurifier.sa2 | Air Purifier Super/Max 2 | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.mc1 | Air Purifier 2S | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.mc2 | Air Purifier 2H | Use Advanced Older Mi Air Purifier driver |
-| WiFi | airdog.airpurifier.x3 | Airdog X3 Air Purifier |  |
-| WiFi | airdog.airpurifier.x5 | Airdog X5 Air Purifier |  |
-| WiFi | airdog.airpurifier.x7sm | Airdog X7s Air Purifier |  |
+| WiFi | airdog.airpurifier.x3 | Airdog X3 Air Purifier | Use Advanced Older Mi Air Purifier driver |
+| WiFi | airdog.airpurifier.x5 | Airdog X5 Air Purifier | Use Advanced Older Mi Air Purifier driver |
+| WiFi | airdog.airpurifier.x7sm | Airdog X7s Air Purifier | Use Advanced Older Mi Air Purifier driver |
 | WiFi | zhimi.airpurifier.ma4 | Air Purifier 3 | Use Advanced Mi Air Purifier MIoT driver | 
 | WiFi | zhimi.airpurifier.mb3 | Air Purifier 3H | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airpurifier.mb3a | Air Purifier 3H | Use Advanced Mi Air Purifier MIoT driver |
