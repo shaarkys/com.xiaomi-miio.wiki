@@ -223,6 +223,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | xiaomi.vacuum.d109gl | Xiaomi Robot Vacuum X20 Max | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.d102gl | Xiaomi Robot Vacuum X20 Pro | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.b108gl | Xiaomi Robot Vacuum S20+ | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
+| WiFi | xiaomi.vacuum.ov43gb | Xiaomi Robot Vacuum H50 | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.ov51gl | Xiaomi Robot Vacuum H40 | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.ov71gl | Xiaomi Robot Vacuum S40 Pro | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 
