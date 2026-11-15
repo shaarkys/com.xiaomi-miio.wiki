@@ -222,6 +222,7 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | xiaomi.vacuum.c108 | Xiaomi Robot Vacuum E5 | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.d109gl | Xiaomi Robot Vacuum X20 Max | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.d102gl | Xiaomi Robot Vacuum X20 Pro | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
+| WiFi | xiaomi.vacuum.d110ch | Mijia Robot Vacuum M40 | Use Xiaomi Vacuum Cleaner MIoT MAX (WiFi). Implemented locally; awaiting TEST release and physical verification ([#345](https://github.com/shaarkys/com.xiaomi-miio/issues/345)). Sweep/mop and water-level controls, dock actions, robot/station fault reporting; room/map controls not included. |
 | WiFi | xiaomi.vacuum.b108gl | Xiaomi Robot Vacuum S20+ | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.ov43gb | Xiaomi Robot Vacuum H50 | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.ov21gl | Xiaomi Robot Vacuum 5 Pro | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
