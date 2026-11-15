@@ -63,8 +63,8 @@
 | WiFi | zhimi.airp.meb1 | Xiaomi Smart Air Purifier Elite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | xiaomi.airp.cpa4 | Xiaomi Smart Air Purifier 4 Compact | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airp.cpa4 | Xiaomi Smart Air Purifier 4 Compact | Use Advanced Mi Air Purifier MIoT driver |
-| WiFi | xiaomi.airp.cpa5 | Xiaomi Smart Pet Care Air Purifier | Use Advanced Mi Air Purifier MIoT driver (Test app; physical verification pending) |
-| WiFi | xiaomi.airp.mb5 | Mijia Smart Air Purifier 6 | Use Advanced Mi Air Purifier MIoT driver (Test app) |
+| WiFi | xiaomi.airp.cpa5 | Xiaomi Smart Pet Care Air Purifier | Use Advanced Mi Air Purifier MIoT driver |
+| WiFi | xiaomi.airp.mb5 | Mijia Smart Air Purifier 6 | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airpurifier.rma1 | Air Purifier 4 Lite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airp.rmb1 | Air Purifier 4 Lite | Use Advanced Mi Air Purifier MIoT driver |
 | WiFi | zhimi.airpurifier.za1 | Smartmi Air Purifier | Use Advanced Mi Air Purifier MIoT driver |
@@ -216,13 +216,13 @@ See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleane
 | WiFi | roidmi.vacuum.v66 | Roidmi Eva | Use Roidmi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.b112 | Xiaomi Robot Vacuum E10 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.b112gl | Xiaomi Robot Vacuum E12 | Xiaomi Vacuum Cleaner MIoT driver |
-| WiFi | xiaomi.vacuum.b106eu | Xiaomi Robot Vacuum S12 | Xiaomi Vacuum Cleaner MIoT driver (Test app: named-room cleaning via Flow; physical verification pending) |
+| WiFi | xiaomi.vacuum.b106eu | Xiaomi Robot Vacuum S12 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.c101 | Xiaomi Self-Cleaning Vacuum Robot 2 C101 | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.c102gl | Xiaomi Robot Vacuum X20+ | Xiaomi Vacuum Cleaner MIoT driver |
 | WiFi | xiaomi.vacuum.c108 | Xiaomi Robot Vacuum E5 | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
-| WiFi | xiaomi.vacuum.d109gl | Xiaomi Robot Vacuum X20 Max | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
-| WiFi | xiaomi.vacuum.d102gl | Xiaomi Robot Vacuum X20 Pro | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
-| WiFi | xiaomi.vacuum.d110ch | Mijia Robot Vacuum M40 | Use Xiaomi Vacuum Cleaner MIoT MAX (WiFi). Implemented locally; awaiting TEST release and physical verification ([#345](https://github.com/shaarkys/com.xiaomi-miio/issues/345)). Sweep/mop and water-level controls, dock actions, robot/station fault reporting; room/map controls not included. |
+| WiFi | xiaomi.vacuum.d109gl | Xiaomi Robot Vacuum X20 Max | Xiaomi Vacuum Cleaner MIoT MAX (WiFi) |
+| WiFi | xiaomi.vacuum.d102gl | Xiaomi Robot Vacuum X20 Pro | Xiaomi Vacuum Cleaner MIoT MAX (WiFi) |
+| WiFi | xiaomi.vacuum.d110ch | Mijia Robot Vacuum M40 | Use Xiaomi Vacuum Cleaner MIoT MAX (WiFi) |
 | WiFi | xiaomi.vacuum.b108gl | Xiaomi Robot Vacuum S20+ | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.ov43gb | Xiaomi Robot Vacuum H50 | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
 | WiFi | xiaomi.vacuum.ov21gl | Xiaomi Robot Vacuum 5 Pro | Xiaomi Vacuum Cleaner MIoT MAX (WiFi)|
