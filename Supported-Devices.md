@@ -136,8 +136,8 @@ For Xiaomi `xiaomi.fan.*` models, use the Advanced Xiaomi Smart Fan MIoT driver 
 | WiFi | zhimi.heater.za2 | Smart Space Heater 1S | Use Smart Space/Fan Heater MIoT driver |
 | WiFi | leshow.heater.bs1s | Smart Space Heater BS1S | Use Smart Space/Fan Heater MIoT driver |
 | WiFi | zhimi.heater.nb1 | Smartmi Smart Fan Heater | Use Smart Space/Fan Heater MIoT driver |
-| WiFi | zhimi.heater.zb1 | Smartmi Smart Convector Heater 1S (EU) | Use the Smart Space/Fan Heater MIoT driver. Supports humidity readings and target temperatures of 16–28 °C in 1 °C steps. Requires app version 3.5.66 or later. |
-| WiFi | zhimi.heater.zb1a | Smartmi Smart Convector Heater 1S | Use the Smart Space/Fan Heater MIoT driver. Humidity readings are available from app version 3.5.66. |
+| WiFi | zhimi.heater.zb1 | Smartmi Smart Convector Heater 1S (EU) | Use the Smart Space/Fan Heater MIoT driver. |
+| WiFi | zhimi.heater.zb1a | Smartmi Smart Convector Heater 1S | Use the Smart Space/Fan Heater MIoT driver. |
 
 ### Vacuum cleaners
 See [this page](https://github.com/jghaanstra/com.xiaomi-miio/wiki/Vacuum-cleaners) for specific details on vacuum cleaner flow cards.
